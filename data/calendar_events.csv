@@ -1,0 +1,57 @@
+academic_year,type,event,start,end
+2024 - 2025,holiday,Zafer Bayramı (Resmi Tatil),2024-08-30,2024-08-30
+2024 - 2025,classes_start,DERSLERİN BAŞLAMASI,2024-09-23,2024-09-23
+2024 - 2025,holiday,Cumhuriyet Bayramı (Resmi Tatil) Not: 28-29 Ekim tarihlerinde ders yapılmayacaktır.,2024-10-28,2024-10-29
+2024 - 2025,classes_end,DERSLERİN SONA ERMESİ,2024-12-31,2024-12-31
+2024 - 2025,holiday,Yeni Yıl Tatili,2025-01-01,2025-01-01
+2024 - 2025,finals,DÖNEM SONU SINAVLARI,2025-01-02,2025-01-12
+2024 - 2025,classes_start,DERSLERİN BAŞLAMASI,2025-02-05,2025-02-05
+2024 - 2025,holiday,Ramazan Bayramı (29 Mart 2025 Arife),2025-03-30,2025-04-01
+2024 - 2025,holiday,Dönem İçi Tatil,2025-03-31,2025-04-04
+2024 - 2025,holiday,Ulusal Egemenlik Ve Çocuk Bayramı (Resmi Tatil),2025-04-23,2025-04-23
+2024 - 2025,holiday,Emek ve Dayanışma Günü (Resmi Tatil) Not: 1-2 Mayıs tarihlerinde ders yapılmayacaktır.,2025-05-01,2025-05-02
+2024 - 2025,holiday,"Atatürk'ü Anma, Gençlik Ve Spor Bayramı (Resmi Tatil)",2025-05-19,2025-05-19
+2024 - 2025,classes_end,DERSLERİN SONA ERMESİ,2025-05-23,2025-05-23
+2024 - 2025,finals,DÖNEM SONU SINAVLARI,2025-05-24,2025-06-04
+2024 - 2025,holiday,Kurban Bayramı Tatili,2025-06-05,2025-06-09
+2024 - 2025,classes_start,DERSLERİN BAŞLAMASI,2025-07-07,2025-07-07
+2024 - 2025,holiday,Demokrasi ve Milli Birlik Günü (Resmi Tatil) Not: 14-15 Temmuz tarihlerinde ders yapılmayacaktır.,2025-07-14,2025-07-15
+2024 - 2025,classes_end,DERSLERİN SONA ERMESİ,2025-08-22,2025-08-22
+2024 - 2025,finals,DÖNEM SONU SINAVLARI,2025-08-23,2025-08-26
+2024 - 2025,holiday,Zafer Bayramı (Resmi Tatil),2025-08-30,2025-08-30
+2025 - 2026,classes_start,DERSLERİN BAŞLAMASI,2025-09-29,2025-09-29
+2025 - 2026,holiday,Cumhuriyet Bayramı (Resmi Tatil) Not: 28 Ekim Yarım Gün Tatil. 12:00’den önce başlayan dersler yürütülecek; 12:00 sonrası yeni ders başlatılmayacaktır.,2025-10-29,2025-10-29
+2025 - 2026,holiday,Yeni Yıl Tatili,2026-01-01,2026-01-01
+2025 - 2026,classes_end,DERSLERİN SONA ERMESİ,2026-01-03,2026-01-03
+2025 - 2026,finals,DÖNEM SONU SINAVLARI,2026-01-04,2026-01-14
+2025 - 2026,classes_start,DERSLERİN BAŞLAMASI,2026-02-16,2026-02-16
+2025 - 2026,holiday,Ramazan Bayramı Tatili (Dönem İçi Tatili),2026-03-19,2026-03-22
+2025 - 2026,holiday,Ulusal Egemenlik Ve Çocuk Bayramı (Resmi Tatil),2026-04-23,2026-04-23
+2025 - 2026,holiday,Emek ve Dayanışma Günü (Resmi Tatil),2026-05-01,2026-05-01
+2025 - 2026,holiday,"Atatürk'ü Anma, Gençlik Ve Spor Bayramı (Resmi Tatil)",2026-05-19,2026-05-19
+2025 - 2026,classes_end,DERSLERİN SONA ERMESİ,2026-05-22,2026-05-22
+2025 - 2026,holiday,Kurban Bayramı Tatili,2026-05-25,2026-05-30
+2025 - 2026,finals,DÖNEM SONU SINAVLARI,2026-06-01,2026-06-10
+2025 - 2026,classes_start,DERSLERİN BAŞLAMASI,2026-07-06,2026-07-06
+2025 - 2026,holiday,Demokrasi ve Milli Birlik Günü (Resmi Tatil),2026-07-15,2026-07-15
+2025 - 2026,classes_end,DERSLERİN SONA ERMESİ,2026-08-21,2026-08-21
+2025 - 2026,finals,DÖNEM SONU SINAVLARI,2026-08-22,2026-08-25
+2025 - 2026,holiday,Zafer Bayramı (Resmi Tatil),2026-08-30,2026-08-30
+2026 - 2027,classes_start,DERSLERİN BAŞLAMASI,2026-09-28,2026-09-28
+2026 - 2027,holiday,Cumhuriyet Bayramı (Resmi Tatil) Not: 28 Ekim Yarım Gün Tatil. 12:00’den önce başlayan dersler yürütülecek; 12:30 sonrası yeni ders başlatılmayacaktır.,2026-10-29,2026-10-29
+2026 - 2027,classes_end,DERSLERİN SONA ERMESİ,2026-12-31,2026-12-31
+2026 - 2027,holiday,Yeni Yıl Tatili,2027-01-01,2027-01-01
+2026 - 2027,finals,DÖNEM SONU SINAVLARI,2027-01-04,2027-01-13
+2026 - 2027,classes_start,DERSLERİN BAŞLAMASI,2027-02-15,2027-02-15
+2026 - 2027,holiday,Ramazan Bayramı Tatili / Dönem İçi Tatili,2027-03-08,2027-03-12
+2026 - 2027,holiday,Ulusal Egemenlik Ve Çocuk Bayramı (Resmi Tatil),2027-04-23,2027-04-23
+2026 - 2027,holiday,Emek ve Dayanışma Günü (Resmi Tatil),2027-05-01,2027-05-01
+2026 - 2027,holiday,Kurban Bayramı Tatili,2027-05-15,2027-05-19
+2026 - 2027,holiday,"Atatürk'ü Anma, Gençlik Ve Spor Bayramı (Resmi Tatil)",2027-05-19,2027-05-19
+2026 - 2027,classes_end,DERSLERİN SONA ERMESİ,2027-05-28,2027-05-28
+2026 - 2027,finals,DÖNEM SONU SINAVLARI,2027-05-29,2027-06-08
+2026 - 2027,classes_start,DERSLERİN BAŞLAMASI,2027-07-05,2027-07-05
+2026 - 2027,holiday,Demokrasi ve Milli Birlik Günü (Resmi Tatil),2027-07-15,2027-07-15
+2026 - 2027,classes_end,DERSLERİN SONA ERMESİ,2027-08-20,2027-08-20
+2026 - 2027,finals,DÖNEM SONU SINAVLARI,2027-08-21,2027-08-24
+2026 - 2027,holiday,Zafer Bayramı (Resmi Tatil),2027-08-30,2027-08-30

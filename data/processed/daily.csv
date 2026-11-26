@@ -1,0 +1,732 @@
+date,midterms_today,is_holiday,is_finals,semester,in_semester,exams_next_7d,days_to_next_exam,n_delivery,spend_delivery,n_campus,spend_campus,n_market,spend_market,n_dine_out,spend_dine_out,n_delivery_meal,n_delivery_night,weekday,abroad
+2024-11-26,0,False,False,Fall 2024,True,0,11.0,1,350,1,70,1,550,0,0,1,0,Tuesday,False
+2024-11-27,0,False,False,Fall 2024,True,0,10.0,2,1110,2,320,0,0,0,0,2,0,Wednesday,False
+2024-11-28,0,False,False,Fall 2024,True,0,9.0,0,0,1,70,0,0,0,0,0,0,Thursday,False
+2024-11-29,0,False,False,Fall 2024,True,0,8.0,0,0,0,0,0,0,0,0,0,0,Friday,False
+2024-11-30,0,False,False,Fall 2024,True,0,7.0,0,0,0,0,0,0,1,260,0,0,Saturday,False
+2024-12-01,0,False,False,Fall 2024,True,1,6.0,1,350,0,0,0,0,1,50,1,0,Sunday,False
+2024-12-02,0,False,False,Fall 2024,True,2,5.0,1,290,2,380,0,0,0,0,1,0,Monday,False
+2024-12-03,0,False,False,Fall 2024,True,2,4.0,3,1380,1,90,0,0,0,0,3,0,Tuesday,False
+2024-12-04,0,False,False,Fall 2024,True,2,3.0,0,0,0,0,0,0,2,1910,0,0,Wednesday,False
+2024-12-05,0,False,False,Fall 2024,True,2,2.0,0,0,3,330,0,0,1,410,0,0,Thursday,False
+2024-12-06,0,False,False,Fall 2024,True,2,1.0,1,270,4,740,0,0,0,0,1,0,Friday,False
+2024-12-07,1,False,False,Fall 2024,True,2,0.0,1,550,5,390,0,0,0,0,1,0,Saturday,False
+2024-12-08,1,False,False,Fall 2024,True,2,0.0,0,0,5,600,0,0,1,3270,0,0,Sunday,False
+2024-12-09,0,False,False,Fall 2024,True,1,5.0,0,0,2,190,0,0,2,2070,0,0,Monday,False
+2024-12-10,0,False,False,Fall 2024,True,1,4.0,2,630,0,0,0,0,1,430,2,0,Tuesday,False
+2024-12-11,0,False,False,Fall 2024,True,1,3.0,0,0,0,0,0,0,1,1370,0,0,Wednesday,False
+2024-12-12,0,False,False,Fall 2024,True,1,2.0,0,0,4,620,0,0,0,0,0,0,Thursday,False
+2024-12-13,0,False,False,Fall 2024,True,1,1.0,1,280,3,110,0,0,1,330,1,0,Friday,False
+2024-12-14,1,False,False,Fall 2024,True,1,0.0,1,640,2,370,0,0,1,80,0,0,Saturday,False
+2024-12-15,0,False,False,Fall 2024,True,0,18.0,2,800,0,0,0,0,0,0,2,1,Sunday,False
+2024-12-16,0,False,False,Fall 2024,True,0,17.0,2,500,0,0,0,0,2,1810,1,0,Monday,False
+2024-12-17,0,False,False,Fall 2024,True,0,16.0,1,350,1,170,0,0,1,350,1,0,Tuesday,False
+2024-12-18,0,False,False,Fall 2024,True,0,15.0,1,260,0,0,0,0,0,0,0,0,Wednesday,False
+2024-12-19,0,False,False,Fall 2024,True,0,14.0,0,0,2,200,1,780,1,580,0,0,Thursday,False
+2024-12-20,0,False,False,Fall 2024,True,0,13.0,0,0,1,320,0,0,0,0,0,0,Friday,False
+2024-12-21,0,False,False,Fall 2024,True,0,12.0,1,250,0,0,0,0,0,0,1,0,Saturday,False
+2024-12-22,0,False,False,Fall 2024,True,0,11.0,0,0,0,0,1,210,4,3530,0,0,Sunday,False
+2024-12-23,0,False,False,Fall 2024,True,0,10.0,2,570,0,0,0,0,0,0,2,0,Monday,False
+2024-12-24,0,False,False,Fall 2024,True,0,9.0,0,0,1,280,0,0,0,0,0,0,Tuesday,False
+2024-12-25,0,False,False,Fall 2024,True,0,8.0,1,250,0,0,0,0,2,1720,1,1,Wednesday,False
+2024-12-26,0,False,False,Fall 2024,True,0,7.0,2,1350,1,80,1,690,1,480,1,0,Thursday,False
+2024-12-27,0,False,False,Fall 2024,True,1,6.0,0,0,4,570,0,0,1,650,0,0,Friday,False
+2024-12-28,0,False,False,Fall 2024,True,2,5.0,1,270,0,0,0,0,1,800,1,0,Saturday,False
+2024-12-29,0,False,False,Fall 2024,True,3,4.0,3,1270,0,0,0,0,1,500,3,0,Sunday,False
+2024-12-30,0,False,False,Fall 2024,True,4,3.0,2,520,2,140,0,0,1,240,2,0,Monday,False
+2024-12-31,0,False,False,Fall 2024,True,5,2.0,0,0,0,0,0,0,1,1540,0,0,Tuesday,False
+2025-01-01,0,True,False,Fall 2024,True,6,1.0,4,1470,0,0,0,0,1,580,3,0,Wednesday,False
+2025-01-02,0,False,True,Fall 2024,True,7,0.0,1,220,1,70,0,0,1,520,1,0,Thursday,False
+2025-01-03,0,False,True,Fall 2024,True,7,0.0,1,510,0,0,1,730,1,120,1,0,Friday,False
+2025-01-04,0,False,True,Fall 2024,True,7,0.0,3,1220,2,50,0,0,0,0,3,0,Saturday,False
+2025-01-05,0,False,True,Fall 2024,True,7,0.0,2,650,2,120,0,0,0,0,2,0,Sunday,False
+2025-01-06,0,False,True,Fall 2024,True,7,0.0,3,1040,1,20,0,0,0,0,3,1,Monday,False
+2025-01-07,0,False,True,Fall 2024,True,6,0.0,0,0,2,550,0,0,2,530,0,0,Tuesday,False
+2025-01-08,0,False,True,Fall 2024,True,5,0.0,3,1200,2,90,0,0,0,0,3,0,Wednesday,False
+2025-01-09,0,False,True,Fall 2024,True,4,0.0,1,370,0,0,0,0,1,440,1,0,Thursday,False
+2025-01-10,0,False,True,Fall 2024,True,3,0.0,0,0,0,0,0,0,0,0,0,0,Friday,False
+2025-01-11,0,False,True,Fall 2024,True,2,0.0,0,0,0,0,0,0,0,0,0,0,Saturday,False
+2025-01-12,0,False,True,Fall 2024,True,1,0.0,0,0,0,0,1,130,0,0,0,0,Sunday,False
+2025-01-13,0,False,False,,False,0,30.0,0,0,0,0,0,0,0,0,0,0,Monday,False
+2025-01-14,0,False,False,,False,0,30.0,0,0,0,0,0,0,0,0,0,0,Tuesday,False
+2025-01-15,0,False,False,,False,0,30.0,0,0,0,0,0,0,1,1550,0,0,Wednesday,False
+2025-01-16,0,False,False,,False,0,30.0,0,0,0,0,0,0,0,0,0,0,Thursday,False
+2025-01-17,0,False,False,,False,0,30.0,1,160,0,0,0,0,0,0,1,0,Friday,False
+2025-01-18,0,False,False,,False,0,30.0,2,1200,0,0,0,0,0,0,1,0,Saturday,False
+2025-01-19,0,False,False,,False,0,30.0,0,0,0,0,0,0,1,330,0,0,Sunday,False
+2025-01-20,0,False,False,,False,0,30.0,0,0,0,0,0,0,0,0,0,0,Monday,False
+2025-01-21,0,False,False,,False,0,30.0,0,0,0,0,0,0,0,0,0,0,Tuesday,False
+2025-01-22,0,False,False,,False,0,30.0,0,0,0,0,0,0,0,0,0,0,Wednesday,False
+2025-01-23,0,False,False,,False,0,30.0,0,0,0,0,0,0,0,0,0,0,Thursday,False
+2025-01-24,0,False,False,,False,0,30.0,0,0,0,0,0,0,0,0,0,0,Friday,False
+2025-01-25,0,False,False,,False,0,30.0,0,0,0,0,0,0,0,0,0,0,Saturday,False
+2025-01-26,0,False,False,,False,0,30.0,0,0,0,0,0,0,0,0,0,0,Sunday,False
+2025-01-27,0,False,False,,False,0,30.0,0,0,0,0,0,0,0,0,0,0,Monday,False
+2025-01-28,0,False,False,,False,0,30.0,0,0,0,0,0,0,0,0,0,0,Tuesday,False
+2025-01-29,0,False,False,,False,0,30.0,0,0,0,0,1,140,0,0,0,0,Wednesday,False
+2025-01-30,0,False,False,,False,0,30.0,0,0,0,0,0,0,0,0,0,0,Thursday,False
+2025-01-31,0,False,False,,False,0,30.0,0,0,0,0,0,0,0,0,0,0,Friday,False
+2025-02-01,0,False,False,,False,0,30.0,1,590,0,0,0,0,0,0,1,1,Saturday,False
+2025-02-02,0,False,False,,False,0,30.0,0,0,0,0,0,0,0,0,0,0,Sunday,False
+2025-02-03,0,False,False,,False,0,30.0,0,0,0,0,0,0,0,0,0,0,Monday,False
+2025-02-04,0,False,False,,False,0,30.0,2,1270,0,0,0,0,0,0,1,1,Tuesday,False
+2025-02-05,0,False,False,Spring 2025,True,0,30.0,1,450,0,0,0,0,0,0,0,0,Wednesday,False
+2025-02-06,0,False,False,Spring 2025,True,0,30.0,0,0,0,0,0,0,1,3850,0,0,Thursday,False
+2025-02-07,0,False,False,Spring 2025,True,0,30.0,1,200,0,0,1,650,0,0,0,0,Friday,False
+2025-02-08,0,False,False,Spring 2025,True,0,30.0,0,0,0,0,0,0,1,1670,0,0,Saturday,False
+2025-02-09,0,False,False,Spring 2025,True,0,30.0,1,220,0,0,0,0,0,0,1,0,Sunday,False
+2025-02-10,0,False,False,Spring 2025,True,0,30.0,1,220,0,0,0,0,1,370,0,0,Monday,False
+2025-02-11,0,False,False,Spring 2025,True,0,30.0,0,0,2,370,1,500,0,0,0,0,Tuesday,False
+2025-02-12,0,False,False,Spring 2025,True,0,30.0,0,0,0,0,1,330,0,0,0,0,Wednesday,False
+2025-02-13,0,False,False,Spring 2025,True,0,30.0,0,0,2,520,0,0,0,0,0,0,Thursday,False
+2025-02-14,0,False,False,Spring 2025,True,0,30.0,1,490,0,0,0,0,0,0,1,0,Friday,False
+2025-02-15,0,False,False,Spring 2025,True,0,29.0,0,0,0,0,0,0,2,550,0,0,Saturday,False
+2025-02-16,0,False,False,Spring 2025,True,0,28.0,0,0,0,0,0,0,0,0,0,0,Sunday,False
+2025-02-17,0,False,False,Spring 2025,True,0,27.0,0,0,0,0,1,1310,1,190,0,0,Monday,False
+2025-02-18,0,False,False,Spring 2025,True,0,26.0,1,970,1,210,0,0,0,0,1,0,Tuesday,False
+2025-02-19,0,False,False,Spring 2025,True,0,25.0,0,0,0,0,1,1210,2,670,0,0,Wednesday,False
+2025-02-20,0,False,False,Spring 2025,True,0,24.0,0,0,0,0,0,0,0,0,0,0,Thursday,False
+2025-02-21,0,False,False,Spring 2025,True,0,23.0,1,1730,0,0,0,0,0,0,1,0,Friday,False
+2025-02-22,0,False,False,Spring 2025,True,0,22.0,0,0,0,0,0,0,1,870,0,0,Saturday,False
+2025-02-23,0,False,False,Spring 2025,True,0,21.0,0,0,0,0,0,0,0,0,0,0,Sunday,False
+2025-02-24,0,False,False,Spring 2025,True,0,20.0,1,340,0,0,1,640,3,1290,1,0,Monday,False
+2025-02-25,0,False,False,Spring 2025,True,0,19.0,0,0,1,140,1,530,0,0,0,0,Tuesday,False
+2025-02-26,0,False,False,Spring 2025,True,0,18.0,0,0,0,0,0,0,2,2140,0,0,Wednesday,False
+2025-02-27,0,False,False,Spring 2025,True,0,17.0,0,0,0,0,1,810,0,0,0,0,Thursday,False
+2025-02-28,0,False,False,Spring 2025,True,0,16.0,0,0,2,430,0,0,0,0,0,0,Friday,False
+2025-03-01,0,False,False,Spring 2025,True,0,15.0,0,0,1,20,0,0,2,2140,0,0,Saturday,False
+2025-03-02,0,False,False,Spring 2025,True,0,14.0,0,0,0,0,0,0,2,430,0,0,Sunday,False
+2025-03-03,0,False,False,Spring 2025,True,0,13.0,0,0,0,0,1,1300,2,3270,0,0,Monday,False
+2025-03-04,0,False,False,Spring 2025,True,0,12.0,1,260,1,130,1,300,0,0,0,0,Tuesday,False
+2025-03-05,0,False,False,Spring 2025,True,0,11.0,0,0,0,0,0,0,0,0,0,0,Wednesday,False
+2025-03-06,0,False,False,Spring 2025,True,0,10.0,1,410,2,90,0,0,3,2440,1,0,Thursday,False
+2025-03-07,0,False,False,Spring 2025,True,0,9.0,1,1010,1,210,0,0,0,0,1,0,Friday,False
+2025-03-08,0,False,False,Spring 2025,True,0,8.0,0,0,0,0,1,2390,0,0,0,0,Saturday,False
+2025-03-09,0,False,False,Spring 2025,True,0,7.0,2,490,0,0,0,0,1,1820,1,0,Sunday,False
+2025-03-10,0,False,False,Spring 2025,True,2,6.0,1,350,0,0,0,0,2,2230,1,0,Monday,False
+2025-03-11,0,False,False,Spring 2025,True,2,5.0,0,0,4,1070,0,0,0,0,0,0,Tuesday,False
+2025-03-12,0,False,False,Spring 2025,True,2,4.0,1,410,0,0,0,0,1,540,1,0,Wednesday,False
+2025-03-13,0,False,False,Spring 2025,True,2,3.0,1,350,1,90,0,0,1,880,1,0,Thursday,False
+2025-03-14,0,False,False,Spring 2025,True,2,2.0,1,350,1,320,0,0,1,470,1,0,Friday,False
+2025-03-15,0,False,False,Spring 2025,True,2,1.0,3,810,0,0,0,0,1,740,3,1,Saturday,False
+2025-03-16,2,False,False,Spring 2025,True,2,0.0,0,0,5,660,0,0,0,0,0,0,Sunday,False
+2025-03-17,0,False,False,Spring 2025,True,0,9.0,2,600,0,0,1,1940,0,0,1,0,Monday,False
+2025-03-18,0,False,False,Spring 2025,True,0,8.0,0,0,2,530,0,0,0,0,0,0,Tuesday,False
+2025-03-19,0,False,False,Spring 2025,True,0,7.0,1,180,0,0,1,960,0,0,1,0,Wednesday,False
+2025-03-20,0,False,False,Spring 2025,True,1,6.0,1,780,1,90,0,0,1,590,1,1,Thursday,False
+2025-03-21,0,False,False,Spring 2025,True,1,5.0,0,0,0,0,0,0,2,1020,0,0,Friday,False
+2025-03-22,0,False,False,Spring 2025,True,1,4.0,0,0,0,0,1,1330,0,0,0,0,Saturday,False
+2025-03-23,0,False,False,Spring 2025,True,1,3.0,1,490,0,0,0,0,0,0,1,0,Sunday,False
+2025-03-24,0,False,False,Spring 2025,True,1,2.0,1,280,2,180,0,0,1,270,1,1,Monday,False
+2025-03-25,0,False,False,Spring 2025,True,1,1.0,0,0,3,330,0,0,1,530,0,0,Tuesday,False
+2025-03-26,1,False,False,Spring 2025,True,1,0.0,0,0,1,330,0,0,0,0,0,0,Wednesday,False
+2025-03-27,0,False,False,Spring 2025,True,0,23.0,2,1010,0,0,2,1470,0,0,1,0,Thursday,False
+2025-03-28,0,False,False,Spring 2025,True,0,22.0,0,0,0,0,0,0,0,0,0,0,Friday,False
+2025-03-29,0,False,False,Spring 2025,True,0,21.0,0,0,0,0,0,0,1,60,0,0,Saturday,False
+2025-03-30,0,True,False,Spring 2025,True,0,20.0,0,0,0,0,0,0,0,0,0,0,Sunday,False
+2025-03-31,0,True,False,Spring 2025,True,0,19.0,0,0,0,0,0,0,0,0,0,0,Monday,False
+2025-04-01,0,True,False,Spring 2025,True,0,18.0,0,0,0,0,1,90,1,220,0,0,Tuesday,False
+2025-04-02,0,True,False,Spring 2025,True,0,17.0,0,0,0,0,1,350,0,0,0,0,Wednesday,False
+2025-04-03,0,True,False,Spring 2025,True,0,16.0,1,490,0,0,0,0,1,490,1,0,Thursday,False
+2025-04-04,0,True,False,Spring 2025,True,0,15.0,0,0,0,0,0,0,0,0,0,0,Friday,False
+2025-04-05,0,False,False,Spring 2025,True,0,14.0,0,0,0,0,0,0,0,0,0,0,Saturday,False
+2025-04-06,0,False,False,Spring 2025,True,0,13.0,0,0,0,0,0,0,1,470,0,0,Sunday,False
+2025-04-07,0,False,False,Spring 2025,True,0,12.0,1,470,0,0,0,0,0,0,1,0,Monday,False
+2025-04-08,0,False,False,Spring 2025,True,0,11.0,1,1050,3,440,1,910,0,0,1,0,Tuesday,False
+2025-04-09,0,False,False,Spring 2025,True,0,10.0,1,480,0,0,0,0,0,0,1,0,Wednesday,False
+2025-04-10,0,False,False,Spring 2025,True,0,9.0,0,0,3,520,1,580,0,0,0,0,Thursday,False
+2025-04-11,0,False,False,Spring 2025,True,0,8.0,0,0,1,90,0,0,0,0,0,0,Friday,False
+2025-04-12,0,False,False,Spring 2025,True,0,7.0,0,0,0,0,0,0,0,0,0,0,Saturday,False
+2025-04-13,0,False,False,Spring 2025,True,1,6.0,1,520,0,0,1,590,0,0,1,0,Sunday,False
+2025-04-14,0,False,False,Spring 2025,True,1,5.0,1,660,0,0,0,0,0,0,1,0,Monday,False
+2025-04-15,0,False,False,Spring 2025,True,1,4.0,0,0,1,100,1,900,1,270,0,0,Tuesday,False
+2025-04-16,0,False,False,Spring 2025,True,2,3.0,1,460,0,0,0,0,0,0,0,0,Wednesday,False
+2025-04-17,0,False,False,Spring 2025,True,2,2.0,1,190,2,200,0,0,1,570,1,0,Thursday,False
+2025-04-18,0,False,False,Spring 2025,True,2,1.0,1,350,2,190,1,820,0,0,1,0,Friday,False
+2025-04-19,1,False,False,Spring 2025,True,2,0.0,3,2410,2,180,0,0,0,0,2,0,Saturday,False
+2025-04-20,0,False,False,Spring 2025,True,2,2.0,2,580,3,380,0,0,0,0,1,0,Sunday,False
+2025-04-21,0,False,False,Spring 2025,True,2,1.0,2,910,0,0,0,0,1,2060,0,0,Monday,False
+2025-04-22,1,False,False,Spring 2025,True,2,0.0,1,360,1,190,0,0,1,1430,0,0,Tuesday,False
+2025-04-23,0,True,False,Spring 2025,True,1,3.0,0,0,0,0,0,0,2,2710,0,0,Wednesday,False
+2025-04-24,0,False,False,Spring 2025,True,1,2.0,1,280,0,0,0,0,1,1250,1,0,Thursday,False
+2025-04-25,0,False,False,Spring 2025,True,1,1.0,2,1010,0,0,0,0,1,730,2,0,Friday,False
+2025-04-26,1,False,False,Spring 2025,True,1,0.0,1,230,0,0,0,0,1,1770,1,0,Saturday,False
+2025-04-27,0,False,False,Spring 2025,True,0,10.0,0,0,0,0,0,0,0,0,0,0,Sunday,False
+2025-04-28,0,False,False,Spring 2025,True,0,9.0,1,490,0,0,1,2490,1,860,0,0,Monday,False
+2025-04-29,0,False,False,Spring 2025,True,0,8.0,0,0,0,0,0,0,1,1300,0,0,Tuesday,False
+2025-04-30,0,False,False,Spring 2025,True,0,7.0,2,1530,0,0,0,0,0,0,1,0,Wednesday,False
+2025-05-01,0,True,False,Spring 2025,True,1,6.0,0,0,1,90,0,0,0,0,0,0,Thursday,False
+2025-05-02,0,True,False,Spring 2025,True,1,5.0,0,0,0,0,0,0,0,0,0,0,Friday,False
+2025-05-03,0,False,False,Spring 2025,True,1,4.0,0,0,0,0,0,0,1,650,0,0,Saturday,False
+2025-05-04,0,False,False,Spring 2025,True,1,3.0,0,0,0,0,0,0,0,0,0,0,Sunday,False
+2025-05-05,0,False,False,Spring 2025,True,2,2.0,1,650,0,0,0,0,0,0,1,0,Monday,False
+2025-05-06,0,False,False,Spring 2025,True,2,1.0,2,840,2,260,0,0,0,0,1,0,Tuesday,False
+2025-05-07,1,False,False,Spring 2025,True,2,0.0,1,430,1,240,1,1500,1,40,1,0,Wednesday,False
+2025-05-08,0,False,False,Spring 2025,True,1,3.0,1,720,1,100,1,530,2,810,1,0,Thursday,False
+2025-05-09,0,False,False,Spring 2025,True,1,2.0,1,250,1,100,0,0,1,310,1,0,Friday,False
+2025-05-10,0,False,False,Spring 2025,True,1,1.0,1,1510,3,280,0,0,1,500,1,0,Saturday,False
+2025-05-11,1,False,False,Spring 2025,True,1,0.0,0,0,4,310,1,1800,0,0,0,0,Sunday,False
+2025-05-12,0,False,False,Spring 2025,True,0,12.0,1,300,0,0,0,0,1,650,0,0,Monday,False
+2025-05-13,0,False,False,Spring 2025,True,0,11.0,0,0,0,0,0,0,0,0,0,0,Tuesday,False
+2025-05-14,0,False,False,Spring 2025,True,0,10.0,1,430,0,0,0,0,0,0,1,0,Wednesday,False
+2025-05-15,0,False,False,Spring 2025,True,0,9.0,0,0,3,440,0,0,0,0,0,0,Thursday,False
+2025-05-16,0,False,False,Spring 2025,True,0,8.0,0,0,0,0,0,0,0,0,0,0,Friday,False
+2025-05-17,0,False,False,Spring 2025,True,0,7.0,1,750,0,0,0,0,0,0,1,0,Saturday,False
+2025-05-18,0,False,False,Spring 2025,True,1,6.0,1,290,0,0,1,110,0,0,0,0,Sunday,False
+2025-05-19,0,True,False,Spring 2025,True,2,5.0,2,1500,0,0,0,0,0,0,1,0,Monday,False
+2025-05-20,0,False,False,Spring 2025,True,3,4.0,0,0,0,0,0,0,0,0,0,0,Tuesday,False
+2025-05-21,0,False,False,Spring 2025,True,4,3.0,2,1110,0,0,0,0,0,0,1,0,Wednesday,False
+2025-05-22,0,False,False,Spring 2025,True,5,2.0,1,770,0,0,0,0,0,0,1,0,Thursday,False
+2025-05-23,0,False,False,Spring 2025,True,6,1.0,1,460,0,0,0,0,0,0,1,0,Friday,False
+2025-05-24,0,False,True,Spring 2025,True,7,0.0,1,380,0,0,0,0,0,0,1,0,Saturday,False
+2025-05-25,0,False,True,Spring 2025,True,7,0.0,2,980,0,0,0,0,0,0,2,0,Sunday,False
+2025-05-26,0,False,True,Spring 2025,True,7,0.0,1,1720,0,0,0,0,0,0,1,0,Monday,False
+2025-05-27,0,False,True,Spring 2025,True,7,0.0,1,740,0,0,0,0,0,0,1,0,Tuesday,False
+2025-05-28,0,False,True,Spring 2025,True,7,0.0,3,1170,0,0,0,0,0,0,3,0,Wednesday,False
+2025-05-29,0,False,True,Spring 2025,True,7,0.0,1,420,1,20,0,0,1,800,1,0,Thursday,False
+2025-05-30,0,False,True,Spring 2025,True,6,0.0,2,990,0,0,0,0,0,0,2,0,Friday,False
+2025-05-31,0,False,True,Spring 2025,True,5,0.0,1,610,1,260,1,1340,0,0,1,0,Saturday,False
+2025-06-01,0,False,True,Spring 2025,True,4,0.0,0,0,0,0,1,1950,0,0,0,0,Sunday,False
+2025-06-02,0,False,True,Spring 2025,True,3,0.0,0,0,1,130,0,0,2,430,0,0,Monday,False
+2025-06-03,0,False,True,Spring 2025,True,2,0.0,2,1110,0,0,0,0,1,940,2,0,Tuesday,False
+2025-06-04,0,False,True,Spring 2025,True,1,0.0,1,750,4,820,0,0,0,0,1,0,Wednesday,False
+2025-06-05,0,True,False,,False,0,30.0,0,0,0,0,0,0,3,2130,0,0,Thursday,False
+2025-06-06,0,True,False,,False,0,30.0,0,0,0,0,0,0,0,0,0,0,Friday,False
+2025-06-07,0,True,False,,False,0,30.0,0,0,0,0,2,280,0,0,0,0,Saturday,False
+2025-06-08,0,True,False,,False,0,30.0,0,0,0,0,0,0,1,770,0,0,Sunday,False
+2025-06-09,0,True,False,,False,0,30.0,0,0,0,0,0,0,1,150,0,0,Monday,False
+2025-06-10,0,False,False,,False,0,30.0,0,0,0,0,0,0,0,0,0,0,Tuesday,False
+2025-06-11,0,False,False,,False,0,30.0,0,0,0,0,0,0,1,180,0,0,Wednesday,False
+2025-06-12,0,False,False,,False,0,30.0,0,0,0,0,0,0,1,340,0,0,Thursday,False
+2025-06-13,0,False,False,,False,0,30.0,0,0,0,0,0,0,0,0,0,0,Friday,False
+2025-06-14,0,False,False,,False,0,30.0,0,0,0,0,0,0,0,0,0,0,Saturday,False
+2025-06-15,0,False,False,,False,0,30.0,0,0,0,0,0,0,0,0,0,0,Sunday,False
+2025-06-16,0,False,False,,False,0,30.0,0,0,0,0,0,0,0,0,0,0,Monday,False
+2025-06-17,0,False,False,,False,0,30.0,0,0,0,0,0,0,2,630,0,0,Tuesday,False
+2025-06-18,0,False,False,,False,0,30.0,0,0,0,0,0,0,0,0,0,0,Wednesday,False
+2025-06-19,0,False,False,,False,0,30.0,2,1170,0,0,0,0,2,1480,2,2,Thursday,False
+2025-06-20,0,False,False,,False,0,30.0,0,0,0,0,0,0,1,2390,0,0,Friday,False
+2025-06-21,0,False,False,,False,0,30.0,1,860,0,0,0,0,0,0,1,0,Saturday,False
+2025-06-22,0,False,False,,False,0,30.0,0,0,0,0,0,0,0,0,0,0,Sunday,False
+2025-06-23,0,False,False,,False,0,30.0,1,860,0,0,0,0,0,0,1,0,Monday,False
+2025-06-24,0,False,False,,False,0,30.0,0,0,0,0,0,0,0,0,0,0,Tuesday,False
+2025-06-25,0,False,False,,False,0,30.0,0,0,0,0,0,0,0,0,0,0,Wednesday,False
+2025-06-26,0,False,False,,False,0,30.0,0,0,0,0,0,0,0,0,0,0,Thursday,False
+2025-06-27,0,False,False,,False,0,30.0,0,0,0,0,0,0,0,0,0,0,Friday,False
+2025-06-28,0,False,False,,False,0,30.0,0,0,0,0,0,0,0,0,0,0,Saturday,False
+2025-06-29,0,False,False,,False,0,30.0,0,0,0,0,0,0,1,590,0,0,Sunday,False
+2025-06-30,0,False,False,,False,0,30.0,0,0,0,0,0,0,1,460,0,0,Monday,False
+2025-07-01,0,False,False,,False,0,30.0,0,0,0,0,0,0,0,0,0,0,Tuesday,False
+2025-07-02,0,False,False,,False,0,30.0,1,880,0,0,0,0,0,0,1,1,Wednesday,False
+2025-07-03,0,False,False,,False,0,30.0,0,0,0,0,0,0,1,850,0,0,Thursday,False
+2025-07-04,0,False,False,,False,0,30.0,0,0,0,0,1,520,1,1490,0,0,Friday,False
+2025-07-05,0,False,False,,False,0,30.0,2,1130,0,0,0,0,2,3230,2,0,Saturday,False
+2025-07-06,0,False,False,,False,0,30.0,2,730,0,0,0,0,0,0,2,0,Sunday,False
+2025-07-07,0,False,False,,False,0,30.0,1,1360,0,0,0,0,1,1000,1,0,Monday,False
+2025-07-08,0,False,False,,False,0,30.0,0,0,0,0,0,0,0,0,0,0,Tuesday,False
+2025-07-09,0,False,False,,False,0,30.0,1,770,0,0,0,0,1,100,1,0,Wednesday,False
+2025-07-10,0,False,False,,False,0,30.0,1,440,1,40,0,0,4,550,1,0,Thursday,False
+2025-07-11,0,False,False,,False,0,30.0,0,0,0,0,0,0,1,710,0,0,Friday,False
+2025-07-12,0,False,False,,False,0,30.0,0,0,0,0,0,0,1,450,0,0,Saturday,False
+2025-07-13,0,False,False,,False,0,30.0,0,0,0,0,0,0,0,0,0,0,Sunday,False
+2025-07-14,0,True,False,,False,0,30.0,0,0,0,0,0,0,1,130,0,0,Monday,False
+2025-07-15,0,True,False,,False,0,30.0,1,640,0,0,1,40,2,600,0,0,Tuesday,False
+2025-07-16,0,False,False,,False,0,30.0,0,0,2,80,1,2390,1,890,0,0,Wednesday,False
+2025-07-17,0,False,False,,False,0,30.0,0,0,1,50,0,0,0,0,0,0,Thursday,False
+2025-07-18,0,False,False,,False,0,30.0,0,0,0,0,0,0,0,0,0,0,Friday,False
+2025-07-19,0,False,False,,False,0,30.0,3,1680,0,0,0,0,1,2690,2,0,Saturday,False
+2025-07-20,0,False,False,,False,0,30.0,2,1970,0,0,0,0,0,0,2,1,Sunday,False
+2025-07-21,0,False,False,,False,0,30.0,0,0,2,90,0,0,1,470,0,0,Monday,False
+2025-07-22,0,False,False,,False,0,30.0,0,0,2,110,0,0,1,3420,0,0,Tuesday,False
+2025-07-23,0,False,False,,False,0,30.0,2,520,1,60,1,2200,0,0,2,0,Wednesday,False
+2025-07-24,0,False,False,,False,0,30.0,0,0,1,60,0,0,2,780,0,0,Thursday,False
+2025-07-25,0,False,False,,False,0,30.0,0,0,1,60,0,0,1,510,0,0,Friday,False
+2025-07-26,0,False,False,,False,0,30.0,0,0,0,0,0,0,0,0,0,0,Saturday,False
+2025-07-27,0,False,False,,False,0,30.0,0,0,0,0,0,0,1,180,0,0,Sunday,False
+2025-07-28,0,False,False,,False,0,30.0,0,0,2,110,0,0,1,810,0,0,Monday,False
+2025-07-29,0,False,False,,False,0,30.0,0,0,3,120,0,0,0,0,0,0,Tuesday,False
+2025-07-30,0,False,False,,False,0,30.0,0,0,2,60,1,420,0,0,0,0,Wednesday,False
+2025-07-31,0,False,False,,False,0,30.0,0,0,2,90,0,0,0,0,0,0,Thursday,False
+2025-08-01,0,False,False,,False,0,30.0,0,0,0,0,0,0,1,70,0,0,Friday,False
+2025-08-02,0,False,False,,False,0,30.0,0,0,0,0,0,0,1,320,0,0,Saturday,False
+2025-08-03,0,False,False,,False,0,30.0,0,0,0,0,1,50,1,510,0,0,Sunday,False
+2025-08-04,0,False,False,,False,0,30.0,0,0,0,0,1,200,1,1120,0,0,Monday,False
+2025-08-05,0,False,False,,False,0,30.0,0,0,1,50,0,0,1,890,0,0,Tuesday,False
+2025-08-06,0,False,False,,False,0,30.0,2,980,2,110,0,0,2,1860,2,0,Wednesday,False
+2025-08-07,0,False,False,,False,0,30.0,0,0,0,0,0,0,3,1450,0,0,Thursday,False
+2025-08-08,0,False,False,,False,0,30.0,0,0,0,0,1,400,0,0,0,0,Friday,False
+2025-08-09,0,False,False,,False,0,30.0,1,780,0,0,0,0,1,400,1,0,Saturday,False
+2025-08-10,0,False,False,,False,0,30.0,2,820,0,0,0,0,1,1320,0,0,Sunday,False
+2025-08-11,0,False,False,,False,0,30.0,0,0,0,0,0,0,2,600,0,0,Monday,False
+2025-08-12,0,False,False,,False,0,30.0,0,0,0,0,1,590,2,1490,0,0,Tuesday,False
+2025-08-13,0,False,False,,False,0,30.0,2,760,0,0,0,0,0,0,2,0,Wednesday,False
+2025-08-14,0,False,False,,False,0,30.0,0,0,0,0,1,300,1,130,0,0,Thursday,False
+2025-08-15,0,False,False,,False,0,30.0,1,600,0,0,0,0,3,1640,0,0,Friday,False
+2025-08-16,0,False,False,,False,0,30.0,0,0,0,0,0,0,0,0,0,0,Saturday,False
+2025-08-17,0,False,False,,False,0,30.0,0,0,0,0,0,0,2,380,0,0,Sunday,False
+2025-08-18,0,False,False,,False,0,30.0,0,0,0,0,0,0,1,1120,0,0,Monday,False
+2025-08-19,0,False,False,,False,0,30.0,1,310,0,0,0,0,2,5780,1,0,Tuesday,False
+2025-08-20,0,False,False,,False,0,30.0,0,0,0,0,0,0,0,0,0,0,Wednesday,False
+2025-08-21,0,False,False,,False,0,30.0,0,0,0,0,0,0,0,0,0,0,Thursday,False
+2025-08-22,0,False,False,,False,0,30.0,0,0,0,0,0,0,0,0,0,0,Friday,False
+2025-08-23,0,False,False,,False,0,30.0,0,0,0,0,0,0,0,0,0,0,Saturday,False
+2025-08-24,0,False,False,,False,0,30.0,0,0,0,0,1,20,1,420,0,0,Sunday,False
+2025-08-25,0,False,False,,False,0,30.0,0,0,0,0,1,510,2,2040,0,0,Monday,False
+2025-08-26,0,False,False,,False,0,30.0,1,250,0,0,0,0,1,640,1,0,Tuesday,False
+2025-08-27,0,False,False,,False,0,30.0,2,710,0,0,0,0,1,330,2,0,Wednesday,False
+2025-08-28,0,False,False,,False,0,30.0,1,360,0,0,0,0,1,550,1,1,Thursday,False
+2025-08-29,0,False,False,,False,0,30.0,0,0,0,0,0,0,0,0,0,0,Friday,False
+2025-08-30,0,True,False,,False,0,30.0,1,330,0,0,0,0,0,0,1,0,Saturday,False
+2025-08-31,0,False,False,,False,0,30.0,2,660,0,0,0,0,2,1580,1,0,Sunday,False
+2025-09-01,0,False,False,,False,0,30.0,1,580,0,0,1,110,2,850,1,0,Monday,False
+2025-09-02,0,False,False,,False,0,30.0,1,360,0,0,0,0,2,1620,1,0,Tuesday,False
+2025-09-03,0,False,False,,False,0,30.0,1,380,0,0,0,0,0,0,1,0,Wednesday,False
+2025-09-04,0,False,False,,False,0,30.0,0,0,0,0,0,0,1,130,0,0,Thursday,False
+2025-09-05,0,False,False,,False,0,30.0,1,390,0,0,0,0,1,130,0,0,Friday,False
+2025-09-06,0,False,False,,False,0,30.0,1,310,0,0,0,0,1,460,0,0,Saturday,False
+2025-09-07,0,False,False,,False,0,30.0,2,1160,1,30,0,0,2,1490,0,0,Sunday,False
+2025-09-08,0,False,False,,False,0,30.0,0,0,0,0,0,0,1,560,0,0,Monday,False
+2025-09-09,0,False,False,,False,0,30.0,0,0,0,0,0,0,3,2610,0,0,Tuesday,False
+2025-09-10,0,False,False,,False,0,30.0,0,0,0,0,0,0,0,0,0,0,Wednesday,False
+2025-09-11,0,False,False,,False,0,30.0,0,0,0,0,1,20,2,1140,0,0,Thursday,False
+2025-09-12,0,False,False,,False,0,30.0,0,0,0,0,0,0,0,0,0,0,Friday,False
+2025-09-13,0,False,False,,False,0,30.0,0,0,0,0,1,70,2,4770,0,0,Saturday,False
+2025-09-14,0,False,False,,False,0,30.0,0,0,0,0,1,900,2,1530,0,0,Sunday,False
+2025-09-15,0,False,False,,False,0,30.0,0,0,0,0,0,0,2,520,0,0,Monday,False
+2025-09-16,0,False,False,,False,0,30.0,0,0,0,0,0,0,2,2180,0,0,Tuesday,False
+2025-09-17,0,False,False,,False,0,30.0,0,0,0,0,0,0,1,130,0,0,Wednesday,False
+2025-09-18,0,False,False,,False,0,30.0,2,1230,0,0,0,0,1,250,2,0,Thursday,False
+2025-09-19,0,False,False,,False,0,30.0,0,0,0,0,0,0,2,930,0,0,Friday,False
+2025-09-20,0,False,False,,False,0,30.0,2,1030,0,0,0,0,1,1070,2,1,Saturday,False
+2025-09-21,0,False,False,,False,0,30.0,0,0,0,0,0,0,0,0,0,0,Sunday,False
+2025-09-22,0,False,False,,False,0,30.0,3,1440,0,0,0,0,0,0,0,0,Monday,False
+2025-09-23,0,False,False,,False,0,30.0,1,530,1,360,1,240,2,1320,1,1,Tuesday,False
+2025-09-24,0,False,False,,False,0,30.0,3,1790,0,0,0,0,0,0,3,1,Wednesday,False
+2025-09-25,0,False,False,,False,0,30.0,1,350,0,0,0,0,0,0,0,0,Thursday,False
+2025-09-26,0,False,False,,False,0,30.0,0,0,0,0,0,0,1,130,0,0,Friday,False
+2025-09-27,0,False,False,,False,0,30.0,0,0,0,0,0,0,2,1090,0,0,Saturday,False
+2025-09-28,0,False,False,,False,0,30.0,0,0,0,0,0,0,1,1800,0,0,Sunday,False
+2025-09-29,0,False,False,Fall 2025,True,0,30.0,1,880,0,0,0,0,2,680,1,0,Monday,False
+2025-09-30,0,False,False,Fall 2025,True,0,30.0,0,0,2,370,0,0,1,4390,0,0,Tuesday,False
+2025-10-01,0,False,False,Fall 2025,True,0,30.0,1,180,2,420,1,60,0,0,0,0,Wednesday,False
+2025-10-02,0,False,False,Fall 2025,True,0,30.0,0,0,3,710,0,0,0,0,0,0,Thursday,False
+2025-10-03,0,False,False,Fall 2025,True,0,29.0,0,0,1,130,0,0,1,640,0,0,Friday,False
+2025-10-04,0,False,False,Fall 2025,True,0,28.0,0,0,0,0,0,0,1,870,0,0,Saturday,False
+2025-10-05,0,False,False,Fall 2025,True,0,27.0,1,200,0,0,0,0,0,0,1,0,Sunday,False
+2025-10-06,0,False,False,Fall 2025,True,0,26.0,0,0,0,0,0,0,2,1640,0,0,Monday,False
+2025-10-07,0,False,False,Fall 2025,True,0,25.0,2,1040,2,590,0,0,1,1530,2,1,Tuesday,False
+2025-10-08,0,False,False,Fall 2025,True,0,24.0,1,550,2,610,0,0,1,130,1,0,Wednesday,False
+2025-10-09,0,False,False,Fall 2025,True,0,23.0,2,730,2,440,0,0,0,0,2,0,Thursday,False
+2025-10-10,0,False,False,Fall 2025,True,0,22.0,2,1940,2,220,0,0,0,0,2,0,Friday,False
+2025-10-11,0,False,False,Fall 2025,True,0,21.0,0,0,0,0,0,0,0,0,0,0,Saturday,False
+2025-10-12,0,False,False,Fall 2025,True,0,20.0,0,0,0,0,0,0,3,5980,0,0,Sunday,False
+2025-10-13,0,False,False,Fall 2025,True,0,19.0,1,550,2,420,0,0,0,0,1,0,Monday,False
+2025-10-14,0,False,False,Fall 2025,True,0,18.0,0,0,1,130,0,0,4,1370,0,0,Tuesday,False
+2025-10-15,0,False,False,Fall 2025,True,0,17.0,0,0,2,360,1,1020,0,0,0,0,Wednesday,False
+2025-10-16,0,False,False,Fall 2025,True,0,16.0,0,0,0,0,0,0,1,300,0,0,Thursday,False
+2025-10-17,0,False,False,Fall 2025,True,0,15.0,0,0,3,1210,0,0,0,0,0,0,Friday,False
+2025-10-18,0,False,False,Fall 2025,True,0,14.0,0,0,0,0,0,0,0,0,0,0,Saturday,False
+2025-10-19,0,False,False,Fall 2025,True,0,13.0,0,0,0,0,0,0,0,0,0,0,Sunday,False
+2025-10-20,0,False,False,Fall 2025,True,0,12.0,0,0,1,130,1,470,0,0,0,0,Monday,False
+2025-10-21,0,False,False,Fall 2025,True,0,11.0,2,890,2,660,0,0,0,0,2,0,Tuesday,False
+2025-10-22,0,False,False,Fall 2025,True,0,10.0,0,0,2,440,0,0,0,0,0,0,Wednesday,False
+2025-10-23,0,False,False,Fall 2025,True,0,9.0,0,0,1,400,1,510,0,0,0,0,Thursday,False
+2025-10-24,0,False,False,Fall 2025,True,0,8.0,0,0,3,700,0,0,0,0,0,0,Friday,False
+2025-10-25,0,False,False,Fall 2025,True,0,7.0,0,0,0,0,1,190,0,0,0,0,Saturday,False
+2025-10-26,0,False,False,Fall 2025,True,1,6.0,1,620,0,0,0,0,0,0,1,0,Sunday,False
+2025-10-27,0,False,False,Fall 2025,True,1,5.0,0,0,0,0,0,0,1,450,0,0,Monday,False
+2025-10-28,0,False,False,Fall 2025,True,1,4.0,0,0,0,0,1,320,0,0,0,0,Tuesday,False
+2025-10-29,0,True,False,Fall 2025,True,1,3.0,1,620,0,0,0,0,1,530,0,0,Wednesday,False
+2025-10-30,0,False,False,Fall 2025,True,1,2.0,0,0,4,1070,0,0,0,0,0,0,Thursday,False
+2025-10-31,0,False,False,Fall 2025,True,1,1.0,0,0,2,340,1,160,3,1270,0,0,Friday,False
+2025-11-01,1,False,False,Fall 2025,True,1,0.0,0,0,3,150,0,0,0,0,0,0,Saturday,False
+2025-11-02,0,False,False,Fall 2025,True,0,11.0,1,280,0,0,0,0,1,630,0,0,Sunday,False
+2025-11-03,0,False,False,Fall 2025,True,0,10.0,0,0,0,0,0,0,0,0,0,0,Monday,False
+2025-11-04,0,False,False,Fall 2025,True,0,9.0,0,0,0,0,0,0,2,860,0,0,Tuesday,False
+2025-11-05,0,False,False,Fall 2025,True,0,8.0,1,240,1,100,0,0,0,0,0,0,Wednesday,False
+2025-11-06,0,False,False,Fall 2025,True,0,7.0,1,340,2,550,0,0,1,230,0,0,Thursday,False
+2025-11-07,0,False,False,Fall 2025,True,2,6.0,1,890,1,130,0,0,0,0,1,0,Friday,False
+2025-11-08,0,False,False,Fall 2025,True,2,5.0,2,1480,0,0,0,0,1,3010,2,0,Saturday,False
+2025-11-09,0,False,False,Fall 2025,True,2,4.0,4,2300,0,0,0,0,1,1100,3,0,Sunday,False
+2025-11-10,0,False,False,Fall 2025,True,2,3.0,1,660,1,150,0,0,3,1580,1,0,Monday,False
+2025-11-11,0,False,False,Fall 2025,True,3,2.0,0,0,2,230,0,0,2,1250,0,0,Tuesday,False
+2025-11-12,0,False,False,Fall 2025,True,3,1.0,2,1030,0,0,0,0,0,0,1,0,Wednesday,False
+2025-11-13,2,False,False,Fall 2025,True,3,0.0,0,0,4,1010,0,0,0,0,0,0,Thursday,False
+2025-11-14,0,False,False,Fall 2025,True,1,3.0,0,0,3,750,0,0,1,1370,0,0,Friday,False
+2025-11-15,0,False,False,Fall 2025,True,1,2.0,2,930,0,0,0,0,0,0,1,0,Saturday,False
+2025-11-16,0,False,False,Fall 2025,True,1,1.0,0,0,0,0,0,0,1,1020,0,0,Sunday,False
+2025-11-17,1,False,False,Fall 2025,True,2,0.0,1,900,1,100,0,0,1,1030,1,0,Monday,False
+2025-11-18,0,False,False,Fall 2025,True,1,5.0,0,0,1,250,0,0,0,0,0,0,Tuesday,False
+2025-11-19,0,False,False,Fall 2025,True,1,4.0,0,0,0,0,0,0,1,990,0,0,Wednesday,False
+2025-11-20,0,False,False,Fall 2025,True,2,3.0,1,340,1,260,0,0,2,1880,1,0,Thursday,False
+2025-11-21,0,False,False,Fall 2025,True,2,2.0,0,0,1,300,0,0,0,0,0,0,Friday,False
+2025-11-22,0,False,False,Fall 2025,True,2,1.0,0,0,2,350,0,0,3,1640,0,0,Saturday,False
+2025-11-23,1,False,False,Fall 2025,True,2,0.0,0,0,1,150,0,0,0,0,0,0,Sunday,False
+2025-11-24,0,False,False,Fall 2025,True,2,2.0,1,1440,1,300,0,0,1,960,0,0,Monday,False
+2025-11-25,0,False,False,Fall 2025,True,2,1.0,2,1430,1,100,0,0,0,0,2,0,Tuesday,False
+2025-11-26,1,False,False,Fall 2025,True,2,0.0,0,0,1,190,0,0,0,0,0,0,Wednesday,False
+2025-11-27,0,False,False,Fall 2025,True,1,3.0,1,460,1,100,0,0,0,0,1,0,Thursday,False
+2025-11-28,0,False,False,Fall 2025,True,1,2.0,0,0,2,250,0,0,1,770,0,0,Friday,False
+2025-11-29,0,False,False,Fall 2025,True,1,1.0,1,760,2,180,0,0,2,1310,0,0,Saturday,False
+2025-11-30,1,False,False,Fall 2025,True,1,0.0,0,0,2,250,0,0,0,0,0,0,Sunday,False
+2025-12-01,0,False,False,Fall 2025,True,0,30.0,0,0,0,0,0,0,4,1750,0,0,Monday,False
+2025-12-02,0,False,False,Fall 2025,True,0,30.0,1,860,0,0,0,0,4,2760,0,0,Tuesday,False
+2025-12-03,0,False,False,Fall 2025,True,0,30.0,0,0,1,250,0,0,0,0,0,0,Wednesday,False
+2025-12-04,0,False,False,Fall 2025,True,0,30.0,0,0,0,0,0,0,0,0,0,0,Thursday,False
+2025-12-05,0,False,False,Fall 2025,True,0,30.0,0,0,0,0,0,0,0,0,0,0,Friday,False
+2025-12-06,0,False,False,Fall 2025,True,0,29.0,2,1150,0,0,0,0,2,2350,1,0,Saturday,False
+2025-12-07,0,False,False,Fall 2025,True,0,28.0,0,0,0,0,1,20,0,0,0,0,Sunday,False
+2025-12-08,0,False,False,Fall 2025,True,0,27.0,2,1020,0,0,0,0,1,980,2,1,Monday,False
+2025-12-09,0,False,False,Fall 2025,True,0,26.0,1,910,1,100,0,0,0,0,1,0,Tuesday,False
+2025-12-10,0,False,False,Fall 2025,True,0,25.0,0,0,3,970,0,0,1,300,0,0,Wednesday,False
+2025-12-11,0,False,False,Fall 2025,True,0,24.0,0,0,1,370,0,0,1,320,0,0,Thursday,False
+2025-12-12,0,False,False,Fall 2025,True,0,23.0,1,240,1,240,0,0,1,580,1,1,Friday,False
+2025-12-13,0,False,False,Fall 2025,True,0,22.0,1,510,0,0,0,0,0,0,1,0,Saturday,False
+2025-12-14,0,False,False,Fall 2025,True,0,21.0,1,440,0,0,0,0,0,0,1,0,Sunday,False
+2025-12-15,0,False,False,Fall 2025,True,0,20.0,0,0,0,0,1,80,0,0,0,0,Monday,False
+2025-12-16,0,False,False,Fall 2025,True,0,19.0,1,310,1,280,2,70,0,0,0,0,Tuesday,False
+2025-12-17,0,False,False,Fall 2025,True,0,18.0,1,590,1,100,0,0,1,1060,1,0,Wednesday,False
+2025-12-18,0,False,False,Fall 2025,True,0,17.0,3,1340,0,0,0,0,0,0,3,0,Thursday,False
+2025-12-19,0,False,False,Fall 2025,True,0,16.0,0,0,4,550,0,0,1,140,0,0,Friday,False
+2025-12-20,0,False,False,Fall 2025,True,0,15.0,0,0,0,0,0,0,1,300,0,0,Saturday,False
+2025-12-21,0,False,False,Fall 2025,True,0,14.0,2,1430,0,0,0,0,0,0,2,0,Sunday,False
+2025-12-22,0,False,False,Fall 2025,True,0,13.0,0,0,1,140,2,1050,0,0,0,0,Monday,False
+2025-12-23,0,False,False,Fall 2025,True,0,12.0,0,0,0,0,1,130,1,1030,0,0,Tuesday,False
+2025-12-24,0,False,False,Fall 2025,True,0,11.0,0,0,1,100,0,0,0,0,0,0,Wednesday,False
+2025-12-25,0,False,False,Fall 2025,True,0,10.0,1,620,2,290,0,0,0,0,1,0,Thursday,False
+2025-12-26,0,False,False,Fall 2025,True,0,9.0,1,640,2,360,0,0,1,960,1,0,Friday,False
+2025-12-27,0,False,False,Fall 2025,True,0,8.0,0,0,0,0,1,110,1,790,0,0,Saturday,False
+2025-12-28,0,False,False,Fall 2025,True,0,7.0,0,0,0,0,0,0,0,0,0,0,Sunday,False
+2025-12-29,0,False,False,Fall 2025,True,1,6.0,0,0,0,0,1,20,0,0,0,0,Monday,False
+2025-12-30,0,False,False,Fall 2025,True,2,5.0,0,0,0,0,2,520,0,0,0,0,Tuesday,False
+2025-12-31,0,False,False,Fall 2025,True,3,4.0,0,0,0,0,0,0,0,0,0,0,Wednesday,False
+2026-01-01,0,True,False,Fall 2025,True,4,3.0,2,3340,0,0,0,0,0,0,2,0,Thursday,False
+2026-01-02,0,False,False,Fall 2025,True,5,2.0,2,1370,1,140,0,0,0,0,2,1,Friday,False
+2026-01-03,0,False,False,Fall 2025,True,6,1.0,3,2220,0,0,0,0,0,0,3,0,Saturday,False
+2026-01-04,0,False,True,Fall 2025,True,7,0.0,2,960,0,0,0,0,0,0,2,0,Sunday,False
+2026-01-05,0,False,True,Fall 2025,True,7,0.0,1,220,1,260,0,0,1,1540,0,0,Monday,False
+2026-01-06,0,False,True,Fall 2025,True,7,0.0,6,4020,0,0,0,0,0,0,6,2,Tuesday,False
+2026-01-07,0,False,True,Fall 2025,True,7,0.0,1,1220,3,500,1,0,0,0,1,0,Wednesday,False
+2026-01-08,0,False,True,Fall 2025,True,7,0.0,2,2050,0,0,0,0,0,0,2,0,Thursday,False
+2026-01-09,0,False,True,Fall 2025,True,6,0.0,3,750,0,0,0,0,1,630,3,0,Friday,False
+2026-01-10,0,False,True,Fall 2025,True,5,0.0,4,2370,0,0,0,0,0,0,4,0,Saturday,False
+2026-01-11,0,False,True,Fall 2025,True,4,0.0,1,230,1,100,0,0,0,0,1,0,Sunday,False
+2026-01-12,0,False,True,Fall 2025,True,3,0.0,0,0,0,0,0,0,1,430,0,0,Monday,False
+2026-01-13,0,False,True,Fall 2025,True,2,0.0,1,230,0,0,0,0,1,660,1,0,Tuesday,False
+2026-01-14,0,False,True,Fall 2025,True,1,0.0,2,850,0,0,0,0,0,0,2,0,Wednesday,False
+2026-01-15,0,False,False,,False,0,30.0,2,1610,0,0,0,0,0,0,2,0,Thursday,False
+2026-01-16,0,False,False,,False,0,30.0,0,0,0,0,0,0,1,210,0,0,Friday,False
+2026-01-17,0,False,False,,False,0,30.0,2,1050,0,0,0,0,0,0,2,1,Saturday,False
+2026-01-18,0,False,False,,False,0,30.0,0,0,0,0,0,0,1,450,0,0,Sunday,False
+2026-01-19,0,False,False,,False,0,30.0,0,0,0,0,0,0,0,0,0,0,Monday,False
+2026-01-20,0,False,False,,False,0,30.0,0,0,0,0,0,0,0,0,0,0,Tuesday,False
+2026-01-21,0,False,False,,False,0,30.0,0,0,0,0,0,0,1,460,0,0,Wednesday,False
+2026-01-22,0,False,False,,False,0,30.0,0,0,0,0,0,0,0,0,0,0,Thursday,False
+2026-01-23,0,False,False,,False,0,30.0,0,0,0,0,0,0,0,0,0,0,Friday,False
+2026-01-24,0,False,False,,False,0,30.0,0,0,0,0,0,0,1,170,0,0,Saturday,False
+2026-01-25,0,False,False,,False,0,30.0,0,0,0,0,0,0,1,490,0,0,Sunday,False
+2026-01-26,0,False,False,,False,0,30.0,0,0,0,0,0,0,0,0,0,0,Monday,False
+2026-01-27,0,False,False,,False,0,30.0,0,0,0,0,0,0,0,0,0,0,Tuesday,False
+2026-01-28,0,False,False,,False,0,30.0,0,0,0,0,0,0,1,860,0,0,Wednesday,False
+2026-01-29,0,False,False,,False,0,30.0,1,290,0,0,0,0,3,1590,1,1,Thursday,False
+2026-01-30,0,False,False,,False,0,30.0,3,3260,0,0,0,0,1,210,2,0,Friday,False
+2026-01-31,0,False,False,,False,0,30.0,0,0,0,0,0,0,0,0,0,0,Saturday,False
+2026-02-01,0,False,False,,False,0,30.0,0,0,0,0,0,0,0,0,0,0,Sunday,False
+2026-02-02,0,False,False,,False,0,30.0,2,710,0,0,0,0,1,460,2,0,Monday,False
+2026-02-03,0,False,False,,False,0,30.0,1,630,0,0,0,0,2,1610,1,0,Tuesday,False
+2026-02-04,0,False,False,,False,0,30.0,1,1250,0,0,0,0,0,0,1,1,Wednesday,False
+2026-02-05,0,False,False,,False,0,30.0,0,0,0,0,0,0,0,0,0,0,Thursday,False
+2026-02-06,0,False,False,,False,0,30.0,0,0,0,0,0,0,0,0,0,0,Friday,False
+2026-02-07,0,False,False,,False,0,30.0,0,0,0,0,0,0,0,0,0,0,Saturday,False
+2026-02-08,0,False,False,,False,0,30.0,1,1470,0,0,0,0,0,0,1,0,Sunday,False
+2026-02-09,0,False,False,,False,0,30.0,1,630,0,0,0,0,0,0,1,0,Monday,False
+2026-02-10,0,False,False,,False,0,30.0,0,0,0,0,0,0,0,0,0,0,Tuesday,False
+2026-02-11,0,False,False,,False,0,30.0,0,0,0,0,0,0,1,1180,0,0,Wednesday,False
+2026-02-12,0,False,False,,False,0,30.0,0,0,0,0,0,0,3,5130,0,0,Thursday,False
+2026-02-13,0,False,False,,False,0,30.0,0,0,0,0,0,0,0,0,0,0,Friday,False
+2026-02-14,0,False,False,,False,0,30.0,1,2180,0,0,0,0,0,0,1,0,Saturday,False
+2026-02-15,0,False,False,,False,0,30.0,0,0,0,0,0,0,0,0,0,0,Sunday,False
+2026-02-16,0,False,False,,False,0,30.0,2,3130,0,0,0,0,0,0,2,0,Monday,False
+2026-02-17,0,False,False,,False,0,30.0,0,0,0,0,0,0,0,0,0,0,Tuesday,False
+2026-02-18,0,False,False,,False,0,30.0,1,500,0,0,0,0,0,0,1,0,Wednesday,False
+2026-02-19,0,False,False,,False,0,30.0,0,0,0,0,0,0,0,0,0,0,Thursday,False
+2026-02-20,0,False,False,,False,0,30.0,1,420,0,0,0,0,1,50,0,0,Friday,False
+2026-02-21,0,False,False,,False,0,30.0,0,0,0,0,0,0,1,260,0,0,Saturday,False
+2026-02-22,0,False,False,,False,0,30.0,2,1410,0,0,0,0,1,1340,2,0,Sunday,False
+2026-02-23,0,False,False,,False,0,30.0,2,1570,0,0,0,0,0,0,2,0,Monday,False
+2026-02-24,0,False,False,,False,0,30.0,2,1320,0,0,0,0,0,0,2,0,Tuesday,False
+2026-02-25,0,False,False,,False,0,30.0,0,0,0,0,0,0,0,0,0,0,Wednesday,False
+2026-02-26,0,False,False,,False,0,30.0,1,1650,0,0,0,0,1,700,1,0,Thursday,False
+2026-02-27,0,False,False,,False,0,30.0,1,290,0,0,0,0,1,220,1,0,Friday,False
+2026-02-28,0,False,False,,False,0,30.0,0,0,0,0,0,0,1,400,0,0,Saturday,False
+2026-03-01,0,False,False,,False,0,30.0,0,0,0,0,0,0,0,0,0,0,Sunday,True
+2026-03-02,0,False,False,,False,0,30.0,0,0,0,0,0,0,1,1190,0,0,Monday,True
+2026-03-03,0,False,False,,False,0,30.0,0,0,0,0,0,0,2,550,0,0,Tuesday,True
+2026-03-04,0,False,False,,False,0,30.0,0,0,0,0,0,0,0,0,0,0,Wednesday,True
+2026-03-05,0,False,False,,False,0,30.0,0,0,0,0,0,0,1,310,0,0,Thursday,True
+2026-03-06,0,False,False,,False,0,30.0,0,0,0,0,0,0,2,7540,0,0,Friday,True
+2026-03-07,0,False,False,,False,0,30.0,0,0,0,0,0,0,0,0,0,0,Saturday,True
+2026-03-08,0,False,False,,False,0,30.0,0,0,0,0,1,450,0,0,0,0,Sunday,True
+2026-03-09,0,False,False,,False,0,30.0,0,0,0,0,0,0,0,0,0,0,Monday,True
+2026-03-10,0,False,False,,False,0,30.0,0,0,0,0,0,0,0,0,0,0,Tuesday,True
+2026-03-11,0,False,False,,False,0,30.0,0,0,0,0,0,0,0,0,0,0,Wednesday,True
+2026-03-12,0,False,False,,False,0,30.0,0,0,0,0,0,0,0,0,0,0,Thursday,True
+2026-03-13,0,False,False,,False,0,30.0,0,0,0,0,0,0,0,0,0,0,Friday,True
+2026-03-14,0,False,False,,False,0,30.0,0,0,0,0,0,0,3,3050,0,0,Saturday,True
+2026-03-15,0,False,False,,False,0,30.0,0,0,0,0,0,0,1,240,0,0,Sunday,True
+2026-03-16,0,False,False,,False,0,30.0,0,0,0,0,0,0,0,0,0,0,Monday,True
+2026-03-17,0,False,False,,False,0,30.0,0,0,0,0,0,0,0,0,0,0,Tuesday,True
+2026-03-18,0,False,False,,False,0,30.0,1,410,0,0,0,0,0,0,1,0,Wednesday,True
+2026-03-19,0,True,False,,False,0,30.0,0,0,0,0,0,0,0,0,0,0,Thursday,True
+2026-03-20,0,True,False,,False,0,30.0,0,0,0,0,0,0,0,0,0,0,Friday,True
+2026-03-21,0,True,False,,False,0,30.0,0,0,0,0,0,0,0,0,0,0,Saturday,True
+2026-03-22,0,True,False,,False,0,30.0,0,0,0,0,0,0,1,430,0,0,Sunday,True
+2026-03-23,0,False,False,,False,0,30.0,1,430,0,0,2,360,0,0,1,0,Monday,True
+2026-03-24,0,False,False,,False,0,30.0,0,0,0,0,0,0,3,1410,0,0,Tuesday,True
+2026-03-25,0,False,False,,False,0,30.0,0,0,0,0,0,0,0,0,0,0,Wednesday,True
+2026-03-26,0,False,False,,False,0,30.0,0,0,0,0,0,0,0,0,0,0,Thursday,True
+2026-03-27,0,False,False,,False,0,30.0,0,0,0,0,1,540,3,3530,0,0,Friday,True
+2026-03-28,0,False,False,,False,0,30.0,0,0,0,0,0,0,2,2180,0,0,Saturday,True
+2026-03-29,0,False,False,,False,0,30.0,0,0,0,0,0,0,0,0,0,0,Sunday,True
+2026-03-30,0,False,False,,False,0,30.0,0,0,0,0,0,0,3,2760,0,0,Monday,True
+2026-03-31,0,False,False,,False,0,30.0,0,0,0,0,0,0,1,1220,0,0,Tuesday,True
+2026-04-01,0,False,False,,False,0,30.0,0,0,0,0,0,0,1,4780,0,0,Wednesday,True
+2026-04-02,0,False,False,,False,0,30.0,0,0,0,0,0,0,0,0,0,0,Thursday,True
+2026-04-03,0,False,False,,False,0,30.0,0,0,0,0,1,1620,1,1120,0,0,Friday,True
+2026-04-04,0,False,False,,False,0,30.0,0,0,0,0,0,0,0,0,0,0,Saturday,True
+2026-04-05,0,False,False,,False,0,30.0,1,3520,0,0,0,0,0,0,1,0,Sunday,True
+2026-04-06,0,False,False,,False,0,30.0,0,0,0,0,0,0,0,0,0,0,Monday,True
+2026-04-07,0,False,False,,False,0,30.0,1,930,0,0,0,0,2,1520,1,1,Tuesday,True
+2026-04-08,0,False,False,,False,0,30.0,0,0,0,0,1,940,0,0,0,0,Wednesday,True
+2026-04-09,0,False,False,,False,0,30.0,0,0,0,0,0,0,1,730,0,0,Thursday,True
+2026-04-10,0,False,False,,False,0,30.0,1,610,0,0,0,0,1,390,1,0,Friday,True
+2026-04-11,0,False,False,,False,0,30.0,3,5410,0,0,0,0,0,0,3,1,Saturday,True
+2026-04-12,0,False,False,,False,0,30.0,1,890,0,0,0,0,1,890,1,0,Sunday,True
+2026-04-13,0,False,False,,False,0,30.0,0,0,0,0,0,0,0,0,0,0,Monday,True
+2026-04-14,0,False,False,,False,0,30.0,2,2750,0,0,0,0,4,1330,2,0,Tuesday,True
+2026-04-15,0,False,False,,False,0,30.0,0,0,0,0,0,0,0,0,0,0,Wednesday,True
+2026-04-16,0,False,False,,False,0,30.0,1,2260,0,0,0,0,0,0,1,0,Thursday,True
+2026-04-17,0,False,False,,False,0,30.0,1,2280,0,0,1,280,0,0,1,0,Friday,True
+2026-04-18,0,False,False,,False,0,30.0,0,0,0,0,0,0,0,0,0,0,Saturday,True
+2026-04-19,0,False,False,,False,0,30.0,0,0,0,0,0,0,1,400,0,0,Sunday,True
+2026-04-20,0,False,False,,False,0,30.0,0,0,0,0,0,0,1,190,0,0,Monday,True
+2026-04-21,0,False,False,,False,0,30.0,0,0,0,0,0,0,0,0,0,0,Tuesday,True
+2026-04-22,0,False,False,,False,0,30.0,0,0,0,0,0,0,1,1100,0,0,Wednesday,True
+2026-04-23,0,True,False,,False,0,30.0,0,0,0,0,0,0,1,220,0,0,Thursday,True
+2026-04-24,0,False,False,,False,0,30.0,0,0,0,0,0,0,0,0,0,0,Friday,True
+2026-04-25,0,False,False,,False,0,30.0,0,0,0,0,1,480,0,0,0,0,Saturday,True
+2026-04-26,0,False,False,,False,0,30.0,0,0,0,0,0,0,2,730,0,0,Sunday,True
+2026-04-27,0,False,False,,False,0,30.0,0,0,0,0,0,0,0,0,0,0,Monday,True
+2026-04-28,0,False,False,,False,0,30.0,0,0,0,0,0,0,0,0,0,0,Tuesday,True
+2026-04-29,0,False,False,,False,0,30.0,1,750,0,0,1,20,0,0,1,0,Wednesday,True
+2026-04-30,0,False,False,,False,0,30.0,0,0,0,0,0,0,1,300,0,0,Thursday,True
+2026-05-01,0,True,False,,False,0,30.0,0,0,0,0,0,0,0,0,0,0,Friday,True
+2026-05-02,0,False,False,,False,0,30.0,0,0,0,0,0,0,1,600,0,0,Saturday,True
+2026-05-03,0,False,False,,False,0,30.0,0,0,0,0,0,0,0,0,0,0,Sunday,True
+2026-05-04,0,False,False,,False,0,30.0,2,1830,0,0,0,0,0,0,2,0,Monday,True
+2026-05-05,0,False,False,,False,0,30.0,1,700,0,0,0,0,0,0,1,0,Tuesday,True
+2026-05-06,0,False,False,,False,0,30.0,0,0,0,0,0,0,0,0,0,0,Wednesday,True
+2026-05-07,0,False,False,,False,0,30.0,0,0,0,0,0,0,0,0,0,0,Thursday,True
+2026-05-08,0,False,False,,False,0,30.0,1,1970,0,0,0,0,0,0,1,0,Friday,True
+2026-05-09,0,False,False,,False,0,30.0,0,0,0,0,0,0,0,0,0,0,Saturday,True
+2026-05-10,0,False,False,,False,0,30.0,1,2710,0,0,0,0,0,0,1,0,Sunday,True
+2026-05-11,0,False,False,,False,0,30.0,0,0,0,0,1,500,0,0,0,0,Monday,True
+2026-05-12,0,False,False,,False,0,30.0,0,0,0,0,0,0,0,0,0,0,Tuesday,True
+2026-05-13,0,False,False,,False,0,30.0,1,600,0,0,0,0,0,0,1,0,Wednesday,True
+2026-05-14,0,False,False,,False,0,30.0,2,2690,0,0,0,0,0,0,2,0,Thursday,True
+2026-05-15,0,False,False,,False,0,30.0,1,930,0,0,0,0,0,0,1,0,Friday,True
+2026-05-16,0,False,False,,False,0,30.0,1,2480,0,0,0,0,0,0,1,0,Saturday,True
+2026-05-17,0,False,False,,False,0,30.0,0,0,0,0,0,0,0,0,0,0,Sunday,True
+2026-05-18,0,False,False,,False,0,30.0,0,0,0,0,0,0,0,0,0,0,Monday,True
+2026-05-19,0,True,False,,False,0,30.0,1,870,0,0,0,0,0,0,1,0,Tuesday,True
+2026-05-20,0,False,False,,False,0,30.0,0,0,0,0,0,0,0,0,0,0,Wednesday,True
+2026-05-21,0,False,False,,False,0,30.0,2,1600,0,0,0,0,1,300,2,0,Thursday,True
+2026-05-22,0,False,False,,False,0,30.0,1,1720,0,0,0,0,0,0,1,0,Friday,True
+2026-05-23,0,False,False,,False,0,30.0,0,0,0,0,0,0,1,3940,0,0,Saturday,True
+2026-05-24,0,False,False,,False,0,30.0,1,1510,0,0,0,0,0,0,1,0,Sunday,True
+2026-05-25,0,True,False,,False,0,30.0,0,0,0,0,0,0,0,0,0,0,Monday,True
+2026-05-26,0,True,False,,False,0,30.0,0,0,0,0,0,0,0,0,0,0,Tuesday,True
+2026-05-27,0,True,False,,False,0,30.0,0,0,0,0,0,0,0,0,0,0,Wednesday,True
+2026-05-28,0,True,False,,False,0,30.0,0,0,0,0,0,0,0,0,0,0,Thursday,True
+2026-05-29,0,True,False,,False,0,30.0,0,0,0,0,0,0,0,0,0,0,Friday,True
+2026-05-30,0,True,False,,False,0,30.0,1,1910,0,0,0,0,1,360,1,0,Saturday,True
+2026-05-31,0,False,False,,False,0,30.0,1,710,0,0,0,0,1,190,1,0,Sunday,True
+2026-06-01,0,False,False,,False,0,30.0,0,0,0,0,0,0,0,0,0,0,Monday,True
+2026-06-02,0,False,False,,False,0,30.0,0,0,0,0,0,0,0,0,0,0,Tuesday,True
+2026-06-03,0,False,False,,False,0,30.0,0,0,0,0,0,0,0,0,0,0,Wednesday,True
+2026-06-04,0,False,False,,False,0,30.0,0,0,0,0,0,0,0,0,0,0,Thursday,True
+2026-06-05,0,False,False,,False,0,30.0,1,930,0,0,0,0,0,0,1,0,Friday,True
+2026-06-06,0,False,False,,False,0,30.0,2,1980,0,0,0,0,0,0,2,0,Saturday,True
+2026-06-07,0,False,False,,False,0,30.0,1,2410,0,0,0,0,0,0,1,0,Sunday,True
+2026-06-08,0,False,False,,False,0,30.0,1,1490,0,0,0,0,0,0,1,0,Monday,True
+2026-06-09,0,False,False,,False,0,30.0,1,1500,0,0,0,0,0,0,1,0,Tuesday,True
+2026-06-10,0,False,False,,False,0,30.0,2,1920,0,0,0,0,2,1170,2,2,Wednesday,True
+2026-06-11,0,False,False,,False,0,30.0,2,1470,0,0,0,0,0,0,2,0,Thursday,True
+2026-06-12,0,False,False,,False,0,30.0,1,1630,0,0,0,0,0,0,1,0,Friday,True
+2026-06-13,0,False,False,,False,0,30.0,0,0,0,0,0,0,0,0,0,0,Saturday,True
+2026-06-14,0,False,False,,False,0,30.0,0,0,0,0,0,0,0,0,0,0,Sunday,True
+2026-06-15,0,False,False,,False,0,30.0,2,1760,0,0,0,0,0,0,2,1,Monday,True
+2026-06-16,0,False,False,,False,0,30.0,0,0,0,0,0,0,0,0,0,0,Tuesday,True
+2026-06-17,0,False,False,,False,0,30.0,0,0,0,0,0,0,0,0,0,0,Wednesday,True
+2026-06-18,0,False,False,,False,0,30.0,1,2430,0,0,0,0,0,0,1,0,Thursday,True
+2026-06-19,0,False,False,,False,0,30.0,1,2740,0,0,0,0,0,0,1,0,Friday,True
+2026-06-20,0,False,False,,False,0,30.0,0,0,0,0,0,0,0,0,0,0,Saturday,True
+2026-06-21,0,False,False,,False,0,30.0,1,1010,0,0,0,0,0,0,1,0,Sunday,True
+2026-06-22,0,False,False,,False,0,30.0,2,2930,0,0,0,0,0,0,2,0,Monday,True
+2026-06-23,0,False,False,,False,0,30.0,2,1770,0,0,1,1520,0,0,2,0,Tuesday,True
+2026-06-24,0,False,False,,False,0,30.0,2,1830,0,0,0,0,0,0,2,0,Wednesday,True
+2026-06-25,0,False,False,,False,0,30.0,1,730,0,0,0,0,2,380,1,0,Thursday,True
+2026-06-26,0,False,False,,False,0,30.0,0,0,0,0,0,0,0,0,0,0,Friday,True
+2026-06-27,0,False,False,,False,0,30.0,0,0,0,0,0,0,0,0,0,0,Saturday,True
+2026-06-28,0,False,False,,False,0,30.0,0,0,0,0,0,0,0,0,0,0,Sunday,True
+2026-06-29,0,False,False,,False,0,30.0,0,0,0,0,0,0,0,0,0,0,Monday,True
+2026-06-30,0,False,False,,False,0,30.0,0,0,0,0,0,0,1,680,0,0,Tuesday,True
+2026-07-01,0,False,False,,False,0,30.0,0,0,0,0,0,0,0,0,0,0,Wednesday,True
+2026-07-02,0,False,False,,False,0,30.0,0,0,0,0,0,0,1,1900,0,0,Thursday,True
+2026-07-03,0,False,False,,False,0,30.0,0,0,0,0,1,2080,0,0,0,0,Friday,True
+2026-07-04,0,False,False,,False,0,30.0,0,0,0,0,0,0,0,0,0,0,Saturday,True
+2026-07-05,0,False,False,,False,0,30.0,0,0,0,0,1,860,0,0,0,0,Sunday,True
+2026-07-06,0,False,False,,False,0,30.0,0,0,0,0,0,0,0,0,0,0,Monday,True
+2026-07-07,0,False,False,,False,0,30.0,0,0,0,0,0,0,0,0,0,0,Tuesday,True
+2026-07-08,0,False,False,,False,0,30.0,0,0,0,0,0,0,0,0,0,0,Wednesday,True
+2026-07-09,0,False,False,,False,0,30.0,0,0,0,0,0,0,0,0,0,0,Thursday,True
+2026-07-10,0,False,False,,False,0,30.0,0,0,0,0,0,0,1,820,0,0,Friday,True
+2026-07-11,0,False,False,,False,0,30.0,0,0,0,0,0,0,0,0,0,0,Saturday,True
+2026-07-12,0,False,False,,False,0,30.0,0,0,0,0,0,0,2,470,0,0,Sunday,True
+2026-07-13,0,False,False,,False,0,30.0,0,0,0,0,0,0,1,5220,0,0,Monday,True
+2026-07-14,0,False,False,,False,0,30.0,1,3000,0,0,0,0,0,0,1,0,Tuesday,True
+2026-07-15,0,True,False,,False,0,30.0,1,260,0,0,0,0,0,0,1,1,Wednesday,True
+2026-07-16,0,False,False,,False,0,30.0,1,520,0,0,0,0,3,1760,1,0,Thursday,True
+2026-07-17,0,False,False,,False,0,30.0,1,460,0,0,0,0,1,1060,1,0,Friday,True
+2026-07-18,0,False,False,,False,0,30.0,1,510,0,0,0,0,0,0,1,0,Saturday,True
+2026-07-19,0,False,False,,False,0,30.0,0,0,0,0,0,0,0,0,0,0,Sunday,True
+2026-07-20,0,False,False,,False,0,30.0,0,0,0,0,0,0,1,510,0,0,Monday,True
+2026-07-21,0,False,False,,False,0,30.0,0,0,0,0,0,0,1,190,0,0,Tuesday,True
+2026-07-22,0,False,False,,False,0,30.0,0,0,0,0,0,0,0,0,0,0,Wednesday,True
+2026-07-23,0,False,False,,False,0,30.0,0,0,0,0,0,0,0,0,0,0,Thursday,True
+2026-07-24,0,False,False,,False,0,30.0,0,0,0,0,0,0,0,0,0,0,Friday,True
+2026-07-25,0,False,False,,False,0,30.0,0,0,0,0,0,0,0,0,0,0,Saturday,True
+2026-07-26,0,False,False,,False,0,30.0,0,0,0,0,0,0,0,0,0,0,Sunday,True
+2026-07-27,0,False,False,,False,0,30.0,0,0,0,0,0,0,1,390,0,0,Monday,True
+2026-07-28,0,False,False,,False,0,30.0,0,0,0,0,1,430,0,0,0,0,Tuesday,True
+2026-07-29,0,False,False,,False,0,30.0,2,1150,1,30,0,0,0,0,2,0,Wednesday,True
+2026-07-30,0,False,False,,False,0,30.0,2,1040,0,0,0,0,2,2000,2,0,Thursday,True
+2026-07-31,0,False,False,,False,0,30.0,0,0,0,0,0,0,3,1330,0,0,Friday,True
+2026-08-01,0,False,False,,False,0,30.0,1,230,0,0,0,0,0,0,1,0,Saturday,True
+2026-08-02,0,False,False,,False,0,30.0,1,280,0,0,0,0,0,0,1,0,Sunday,True
+2026-08-03,0,False,False,,False,0,30.0,0,0,0,0,0,0,1,290,0,0,Monday,True
+2026-08-04,0,False,False,,False,0,30.0,0,0,0,0,2,40,0,0,0,0,Tuesday,False
+2026-08-05,0,False,False,,False,0,30.0,0,0,0,0,0,0,2,540,0,0,Wednesday,False
+2026-08-06,0,False,False,,False,0,30.0,1,720,0,0,1,970,0,0,1,0,Thursday,False
+2026-08-07,0,False,False,,False,0,30.0,1,390,0,0,0,0,0,0,1,1,Friday,False
+2026-08-08,0,False,False,,False,0,30.0,4,2090,0,0,0,0,0,0,4,0,Saturday,False
+2026-08-09,0,False,False,,False,0,30.0,0,0,0,0,0,0,6,2180,0,0,Sunday,False
+2026-08-10,0,False,False,,False,0,30.0,0,0,0,0,0,0,1,1380,0,0,Monday,False
+2026-08-11,0,False,False,,False,0,30.0,0,0,0,0,0,0,1,760,0,0,Tuesday,False
+2026-08-12,0,False,False,,False,0,30.0,0,0,0,0,0,0,0,0,0,0,Wednesday,False
+2026-08-13,0,False,False,,False,0,30.0,0,0,0,0,0,0,1,2780,0,0,Thursday,False
+2026-08-14,0,False,False,,False,0,30.0,1,1050,0,0,0,0,0,0,1,0,Friday,False
+2026-08-15,0,False,False,,False,0,30.0,2,1310,0,0,0,0,0,0,1,0,Saturday,False
+2026-08-16,0,False,False,,False,0,30.0,1,650,0,0,0,0,1,4820,0,0,Sunday,False
+2026-08-17,0,False,False,,False,0,30.0,1,340,0,0,0,0,1,1130,1,0,Monday,False
+2026-08-18,0,False,False,,False,0,30.0,0,0,0,0,0,0,0,0,0,0,Tuesday,False
+2026-08-19,0,False,False,,False,0,30.0,1,1040,0,0,1,660,0,0,1,0,Wednesday,False
+2026-08-20,0,False,False,,False,0,30.0,0,0,0,0,0,0,3,1200,0,0,Thursday,False
+2026-08-21,0,False,False,,False,0,30.0,0,0,0,0,0,0,3,1560,0,0,Friday,False
+2026-08-22,0,False,False,,False,0,30.0,0,0,0,0,0,0,0,0,0,0,Saturday,False
+2026-08-23,0,False,False,,False,0,30.0,1,460,0,0,0,0,1,560,1,1,Sunday,False
+2026-08-24,0,False,False,,False,0,30.0,0,0,0,0,0,0,1,180,0,0,Monday,False
+2026-08-25,0,False,False,,False,0,30.0,1,1530,0,0,0,0,0,0,1,0,Tuesday,False
+2026-08-26,0,False,False,,False,0,30.0,0,0,0,0,0,0,1,1200,0,0,Wednesday,False
+2026-08-27,0,False,False,,False,0,30.0,1,870,0,0,0,0,0,0,1,0,Thursday,False
+2026-08-28,0,False,False,,False,0,30.0,1,400,0,0,0,0,0,0,1,0,Friday,False
+2026-08-29,0,False,False,,False,0,30.0,1,220,0,0,0,0,1,2100,1,0,Saturday,False
+2026-08-30,0,True,False,,False,0,30.0,1,1080,0,0,0,0,1,3240,0,0,Sunday,False
+2026-08-31,0,False,False,,False,0,30.0,0,0,0,0,0,0,1,2070,0,0,Monday,False
+2026-09-01,0,False,False,,False,0,30.0,0,0,0,0,0,0,0,0,0,0,Tuesday,False
+2026-09-02,0,False,False,,False,0,30.0,1,1230,0,0,0,0,0,0,1,0,Wednesday,False
+2026-09-03,0,False,False,,False,0,30.0,1,790,0,0,0,0,0,0,1,0,Thursday,False
+2026-09-04,0,False,False,,False,0,30.0,0,0,0,0,0,0,0,0,0,0,Friday,False
+2026-09-05,0,False,False,,False,0,30.0,0,0,0,0,0,0,0,0,0,0,Saturday,False
+2026-09-06,0,False,False,,False,0,30.0,0,0,0,0,0,0,1,460,0,0,Sunday,False
+2026-09-07,0,False,False,,False,0,30.0,1,900,0,0,0,0,1,1990,1,0,Monday,False
+2026-09-08,0,False,False,,False,0,30.0,1,1030,0,0,0,0,0,0,1,0,Tuesday,False
+2026-09-09,0,False,False,,False,0,30.0,1,2600,0,0,0,0,0,0,1,0,Wednesday,False
+2026-09-10,0,False,False,,False,0,30.0,0,0,0,0,0,0,1,4580,0,0,Thursday,False
+2026-09-11,0,False,False,,False,0,30.0,0,0,0,0,0,0,0,0,0,0,Friday,False
+2026-09-12,0,False,False,,False,0,30.0,0,0,0,0,0,0,0,0,0,0,Saturday,False
+2026-09-13,0,False,False,,False,0,30.0,1,1640,0,0,0,0,0,0,1,0,Sunday,False
+2026-09-14,0,False,False,,False,0,30.0,0,0,0,0,0,0,1,1350,0,0,Monday,False
+2026-09-15,0,False,False,,False,0,30.0,1,1360,0,0,0,0,0,0,1,0,Tuesday,False
+2026-09-16,0,False,False,,False,0,30.0,1,640,0,0,0,0,1,450,1,0,Wednesday,False
+2026-09-17,0,False,False,,False,0,30.0,1,1320,0,0,0,0,0,0,1,0,Thursday,False
+2026-09-18,0,False,False,,False,0,30.0,0,0,0,0,0,0,0,0,0,0,Friday,False
+2026-09-19,0,False,False,,False,0,30.0,0,0,0,0,0,0,0,0,0,0,Saturday,False
+2026-09-20,0,False,False,,False,0,30.0,0,0,0,0,0,0,1,210,0,0,Sunday,False
+2026-09-21,0,False,False,,False,0,30.0,0,0,0,0,1,1150,0,0,0,0,Monday,False
+2026-09-22,0,False,False,,False,0,30.0,0,0,0,0,0,0,0,0,0,0,Tuesday,False
+2026-09-23,0,False,False,,False,0,30.0,0,0,0,0,0,0,0,0,0,0,Wednesday,False
+2026-09-24,0,False,False,,False,0,30.0,0,0,0,0,0,0,0,0,0,0,Thursday,False
+2026-09-25,0,False,False,,False,0,30.0,0,0,0,0,0,0,0,0,0,0,Friday,False
+2026-09-26,0,False,False,,False,0,30.0,0,0,0,0,0,0,1,1200,0,0,Saturday,False
+2026-09-27,0,False,False,,False,0,30.0,2,1220,0,0,0,0,1,1860,2,0,Sunday,False
+2026-09-28,0,False,False,Fall 2026,True,0,30.0,3,3560,0,0,0,0,0,0,1,0,Monday,False
+2026-09-29,0,False,False,Fall 2026,True,0,30.0,0,0,0,0,0,0,1,410,0,0,Tuesday,False
+2026-09-30,0,False,False,Fall 2026,True,0,30.0,0,0,3,640,0,0,0,0,0,0,Wednesday,False
+2026-10-01,0,False,False,Fall 2026,True,0,30.0,3,2170,0,0,0,0,1,2130,3,0,Thursday,False
+2026-10-02,0,False,False,Fall 2026,True,0,30.0,0,0,2,280,0,0,1,3960,0,0,Friday,False
+2026-10-03,0,False,False,Fall 2026,True,0,30.0,0,0,0,0,0,0,1,700,0,0,Saturday,False
+2026-10-04,0,False,False,Fall 2026,True,0,30.0,1,610,0,0,0,0,0,0,0,0,Sunday,False
+2026-10-05,0,False,False,Fall 2026,True,0,30.0,1,710,0,0,0,0,0,0,1,0,Monday,False
+2026-10-06,0,False,False,Fall 2026,True,0,29.0,0,0,3,950,0,0,0,0,0,0,Tuesday,False
+2026-10-07,0,False,False,Fall 2026,True,0,28.0,0,0,0,0,0,0,1,120,0,0,Wednesday,False
+2026-10-08,0,False,False,Fall 2026,True,0,27.0,3,2930,2,650,0,0,0,0,3,0,Thursday,False
+2026-10-09,0,False,False,Fall 2026,True,0,26.0,0,0,1,140,0,0,1,130,0,0,Friday,False
+2026-10-10,0,False,False,Fall 2026,True,0,25.0,1,900,0,0,0,0,0,0,1,0,Saturday,False
+2026-10-11,0,False,False,Fall 2026,True,0,24.0,0,0,0,0,0,0,1,2650,0,0,Sunday,False
+2026-10-12,0,False,False,Fall 2026,True,0,23.0,1,650,3,240,0,0,0,0,1,0,Monday,False
+2026-10-13,0,False,False,Fall 2026,True,0,22.0,0,0,0,0,0,0,2,2260,0,0,Tuesday,False
+2026-10-14,0,False,False,Fall 2026,True,0,21.0,0,0,2,750,0,0,0,0,0,0,Wednesday,False
+2026-10-15,0,False,False,Fall 2026,True,0,20.0,0,0,0,0,0,0,0,0,0,0,Thursday,False
+2026-10-16,0,False,False,Fall 2026,True,0,19.0,0,0,0,0,0,0,0,0,0,0,Friday,False
+2026-10-17,0,False,False,Fall 2026,True,0,18.0,0,0,0,0,0,0,0,0,0,0,Saturday,False
+2026-10-18,0,False,False,Fall 2026,True,0,17.0,0,0,0,0,0,0,0,0,0,0,Sunday,False
+2026-10-19,0,False,False,Fall 2026,True,0,16.0,1,950,2,540,0,0,0,0,0,0,Monday,False
+2026-10-20,0,False,False,Fall 2026,True,0,15.0,0,0,2,330,0,0,1,1720,0,0,Tuesday,False
+2026-10-21,0,False,False,Fall 2026,True,0,14.0,2,1280,1,170,0,0,0,0,1,0,Wednesday,False
+2026-10-22,0,False,False,Fall 2026,True,0,13.0,1,630,0,0,0,0,0,0,1,0,Thursday,False
+2026-10-23,0,False,False,Fall 2026,True,0,12.0,1,970,0,0,0,0,0,0,1,0,Friday,False
+2026-10-24,0,False,False,Fall 2026,True,0,11.0,0,0,0,0,0,0,1,1030,0,0,Saturday,False
+2026-10-25,0,False,False,Fall 2026,True,0,10.0,0,0,0,0,0,0,1,1490,0,0,Sunday,False
+2026-10-26,0,False,False,Fall 2026,True,0,9.0,0,0,1,200,0,0,1,400,0,0,Monday,False
+2026-10-27,0,False,False,Fall 2026,True,0,8.0,2,1160,0,0,0,0,0,0,2,0,Tuesday,False
+2026-10-28,0,False,False,Fall 2026,True,0,7.0,1,830,0,0,1,1250,0,0,1,0,Wednesday,False
+2026-10-29,0,True,False,Fall 2026,True,1,6.0,1,770,0,0,0,0,0,0,1,0,Thursday,False
+2026-10-30,0,False,False,Fall 2026,True,1,5.0,1,990,0,0,0,0,0,0,1,0,Friday,False
+2026-10-31,0,False,False,Fall 2026,True,1,4.0,2,1570,0,0,0,0,0,0,2,0,Saturday,False
+2026-11-01,0,False,False,Fall 2026,True,1,3.0,1,850,1,320,0,0,0,0,0,0,Sunday,False
+2026-11-02,0,False,False,Fall 2026,True,1,2.0,2,1080,1,160,0,0,1,640,2,0,Monday,False
+2026-11-03,0,False,False,Fall 2026,True,1,1.0,3,1800,0,0,0,0,0,0,3,0,Tuesday,False
+2026-11-04,1,False,False,Fall 2026,True,1,0.0,1,770,1,380,0,0,1,890,1,0,Wednesday,False
+2026-11-05,0,False,False,Fall 2026,True,0,8.0,1,830,2,410,0,0,1,640,1,0,Thursday,False
+2026-11-06,0,False,False,Fall 2026,True,0,7.0,1,870,0,0,0,0,1,1880,0,0,Friday,False
+2026-11-07,0,False,False,Fall 2026,True,1,6.0,1,1260,0,0,0,0,0,0,1,0,Saturday,False
+2026-11-08,0,False,False,Fall 2026,True,1,5.0,1,460,0,0,0,0,1,800,1,0,Sunday,False
+2026-11-09,0,False,False,Fall 2026,True,2,4.0,1,240,1,160,0,0,2,4610,1,0,Monday,False
+2026-11-10,0,False,False,Fall 2026,True,2,3.0,3,3430,0,0,0,0,0,0,2,0,Tuesday,False
+2026-11-11,0,False,False,Fall 2026,True,2,2.0,0,0,0,0,0,0,1,890,0,0,Wednesday,False
+2026-11-12,0,False,False,Fall 2026,True,3,1.0,3,2880,1,190,0,0,0,0,2,0,Thursday,False
+2026-11-13,1,False,False,Fall 2026,True,3,0.0,3,1700,1,350,0,0,0,0,3,0,Friday,False
+2026-11-14,0,False,False,Fall 2026,True,2,1.0,1,670,1,190,0,0,1,1260,1,0,Saturday,False
+2026-11-15,1,False,False,Fall 2026,True,2,0.0,0,0,1,550,0,0,0,0,0,0,Sunday,False
+2026-11-16,0,False,False,Fall 2026,True,2,2.0,1,990,1,190,0,0,0,0,1,0,Monday,False
+2026-11-17,0,False,False,Fall 2026,True,2,1.0,1,990,3,1160,0,0,0,0,1,0,Tuesday,False
+2026-11-18,1,False,False,Fall 2026,True,2,0.0,3,1780,1,190,0,0,0,0,2,0,Wednesday,False
+2026-11-19,0,False,False,Fall 2026,True,1,3.0,2,980,1,500,0,0,0,0,2,0,Thursday,False
+2026-11-20,0,False,False,Fall 2026,True,1,2.0,2,2030,2,900,0,0,0,0,1,0,Friday,False
+2026-11-21,0,False,False,Fall 2026,True,1,1.0,0,0,0,0,0,0,0,0,0,0,Saturday,False
+2026-11-22,1,False,False,Fall 2026,True,1,0.0,1,330,1,490,0,0,0,0,1,0,Sunday,False
+2026-11-23,0,False,False,Fall 2026,True,0,10.0,1,1470,0,0,0,0,0,0,0,0,Monday,False
+2026-11-24,0,False,False,Fall 2026,True,0,9.0,0,0,0,0,0,0,1,1350,0,0,Tuesday,False
+2026-11-25,0,False,False,Fall 2026,True,0,8.0,1,530,1,160,0,0,0,0,1,0,Wednesday,False
+2026-11-26,0,False,False,Fall 2026,True,0,7.0,1,680,0,0,0,0,0,0,1,0,Thursday,False

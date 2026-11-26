@@ -1,0 +1,16 @@
+# Raw / personal data. NEVER commit.
+# Saved calendar pages (the raw bank statement is not kept in the project at all)
+data/raw/
+# Card purchases with merchant names (no IBAN/name/balance, still private)
+data/private/
+# Safety net: never commit spreadsheets or PDFs that could be statements/transcripts
+*.xls
+*.xlsx
+*.pdf
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+.DS_Store
