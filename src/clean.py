@@ -6,10 +6,12 @@ Reads (local only, gitignored - produced by src/extract_private.py):
 Reads (committed):
     data/midterms.csv                  midterm dates collected from SUCourse e-mails
     data/calendar_events.csv           finals/holidays (src/build_calendar.py)
+    data/cpi_tr.csv                    monthly CPI deflator (src/build_cpi.py)
 
 Writes (committed, no personal identifiers, balances, IBAN or counterpart names):
     data/processed/food_transactions.csv   one row per food purchase
-                                           (hour only, amount rounded to 10 TL)
+                                           (hour only, amount rounded to 10 TL,
+                                           plus CPI-deflated real amounts)
     data/processed/daily.csv               one row per day, counts/spend + exam features
     data/processed/weekly.csv              one row per ISO week
 
@@ -24,6 +26,7 @@ import pandas as pd
 ROOT = Path(__file__).resolve().parents[1]
 PURCHASES = ROOT / "data" / "private" / "card_purchases.csv"
 OUT = ROOT / "data" / "processed"
+CPI = ROOT / "data" / "cpi_tr.csv"
 
 # Period spent abroad on Erasmus (Italy): excluded from the analysis.
 ABROAD = (pd.Timestamp("2026-03-01"), pd.Timestamp("2026-08-03"))
@@ -140,6 +143,37 @@ def build_transactions(purchases: pd.DataFrame):
     return food[cols].reset_index(drop=True), purchases
 
 
+def add_real_amounts(food: pd.DataFrame) -> pd.DataFrame:
+    """Deflate nominal TL amounts to prices of the base month (latest CPI month).
+
+    amount_real_try = amount_try * CPI(base) / CPI(month of purchase), whole TL.
+    Computed from the 10-TL-rounded amount so the exact amount cannot be recovered.
+    Months after the latest published CPI reuse the last index
+    (cpi_carried_forward = True). Rows abroad (Italy, EUR spending) are not
+    deflated with Turkish CPI: real amounts stay empty.
+    If data/cpi_tr.csv has the restaurants & hotels sub-index, amount_real_rest_try
+    is added the same way.
+    """
+    cpi = pd.read_csv(CPI)
+    cpi["month"] = pd.PeriodIndex(cpi["month"], freq="M")
+    cpi = cpi.set_index("month").sort_index()
+    base = cpi.index.max()
+    month = food["date"].dt.to_period("M")
+    carried = month > base
+    month = month.where(~carried, base)
+    series = {"amount_real_try": "cpi_general"}
+    if cpi["cpi_restaurants_hotels"].notna().all():
+        series["amount_real_rest_try"] = "cpi_restaurants_hotels"
+    for col, idx in series.items():
+        level = cpi[idx]
+        factor = level.loc[base] / month.map(level)
+        real = np.floor(food["amount_try"] * factor + 0.5)
+        food[col] = real.where(~food["abroad"]).astype("Int64")
+    food["cpi_carried_forward"] = carried
+    print(f"CPI base month: {base} (real amounts in {base} TL); deflators: {list(series.values())}")
+    return food
+
+
 def round_to_10(x: pd.Series) -> pd.Series:
     """Round half-up to the nearest 10 TL (487.50 -> 490, 485 -> 490)."""
     return (np.floor(x / 10 + 0.5) * 10).astype(int)
@@ -198,6 +232,7 @@ def main():
     OUT.mkdir(parents=True, exist_ok=True)
     purchases_all = load_purchases()
     food, purchases = build_transactions(purchases_all)
+    food = add_real_amounts(food)
     food.to_csv(OUT / "food_transactions.csv", index=False)
 
     days = pd.date_range(purchases_all["date"].min(), purchases_all["date"].max(), freq="D")
@@ -212,6 +247,11 @@ def main():
     daily["n_delivery_night"] = night.groupby("date").size().reindex(days, fill_value=0).values
     daily["weekday"] = days.day_name()
     daily["abroad"] = (days >= ABROAD[0]) & (days <= ABROAD[1])
+    # real (CPI-deflated) spend, empty for days abroad
+    for cat in ["delivery", "campus", "market", "dine_out"]:
+        sub = food[food["category"] == cat].groupby("date")["amount_real_try"].sum()
+        daily[f"spend_real_{cat}"] = (sub.reindex(days, fill_value=0).astype("Int64")
+                                      .where(~daily["abroad"]).values)
     daily = daily.reset_index()  # spend_* = sums of the rounded (10 TL) amounts
     daily.to_csv(OUT / "daily.csv", index=False)
 
@@ -224,6 +264,8 @@ def main():
                                                         "midterms_today": "midterms"})
     weekly["exam_week"] = (weekly["midterms"] > 0) | weekly["is_finals"]
     weekly = weekly[weekly["n_days"] == 7].reset_index()  # drop partial first/last weeks
+    real_cols = [c for c in weekly.columns if c.startswith("spend_real_")]
+    weekly = weekly[[c for c in weekly.columns if c not in real_cols] + real_cols]
     weekly.to_csv(OUT / "weekly.csv", index=False)
 
     # ---------------- report ----------------
