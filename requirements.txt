@@ -3,3 +3,5 @@ numpy>=1.24
 xlrd>=2.0
 matplotlib>=3.7
 jupyter>=1.0
+scipy>=1.10
+statsmodels>=0.14
