@@ -6,6 +6,7 @@ Reads (local only, gitignored - produced by src/extract_private.py):
 Reads (committed):
     data/midterms.csv                  midterm dates collected from SUCourse e-mails
     data/calendar_events.csv           finals/holidays (src/build_calendar.py)
+    data/final_counts.csv              number of finals per term taken (dates unknown)
     data/cpi_tr.csv                    monthly CPI deflator (src/build_cpi.py)
 
 Writes (committed, no personal identifiers, balances, IBAN or counterpart names):
@@ -27,6 +28,7 @@ ROOT = Path(__file__).resolve().parents[1]
 PURCHASES = ROOT / "data" / "private" / "card_purchases.csv"
 OUT = ROOT / "data" / "processed"
 CPI = ROOT / "data" / "cpi_tr.csv"
+FINAL_COUNTS = ROOT / "data" / "final_counts.csv"
 
 # Period spent abroad on Erasmus (Italy): excluded from the analysis.
 ABROAD = (pd.Timestamp("2026-03-01"), pd.Timestamp("2026-08-03"))
@@ -179,6 +181,26 @@ def round_to_10(x: pd.Series) -> pd.Series:
     return (np.floor(x / 10 + 0.5) * 10).astype(int)
 
 
+def load_final_counts(cal: pd.DataFrame) -> pd.DataFrame:
+    """Official finals periods of the terms taken + number of finals per term.
+
+    Checks that every period matches a finals row of data/calendar_events.csv.
+    """
+    fc = pd.read_csv(FINAL_COUNTS, parse_dates=["finals_start", "finals_end"])
+    cal_fin = set(zip(cal.loc[cal["type"] == "finals", "start"],
+                      cal.loc[cal["type"] == "finals", "end"]))
+    for r in fc.itertuples():
+        if (r.finals_start, r.finals_end) not in cal_fin:
+            raise SystemExit(f"{FINAL_COUNTS.name}: {r.term} finals period "
+                             f"{r.finals_start.date()}..{r.finals_end.date()} not in calendar_events.csv")
+        a, b = SEMESTERS[r.term]
+        if not (pd.Timestamp(a) <= r.finals_end <= pd.Timestamp(b)):
+            raise SystemExit(f"{FINAL_COUNTS.name}: {r.term} finals outside the semester")
+    n_days = (fc["finals_end"] - fc["finals_start"]).dt.days + 1
+    fc["load_per_day"] = fc["n_finals"] / n_days
+    return fc
+
+
 def exam_features(days: pd.DatetimeIndex) -> pd.DataFrame:
     mid = pd.read_csv(ROOT / "data" / "midterms.csv", parse_dates=["date"])
     cal = pd.read_csv(ROOT / "data" / "calendar_events.csv", parse_dates=["start", "end"])
@@ -196,29 +218,38 @@ def exam_features(days: pd.DatetimeIndex) -> pd.DataFrame:
 
     f["is_holiday"] = in_ranges("holiday")
 
-    # finals only count for semesters actually taken
-    finals = cal[cal["type"] == "finals"]
-    taken = [(pd.Timestamp(a), pd.Timestamp(b)) for a, b in SEMESTERS.values()]
-    finals = finals[finals["end"].apply(lambda e: any(a <= e <= b for a, b in taken))]
+    # Finals: personal final-exam dates are unknown, only the official finals
+    # period and the number of courses taken (data/final_counts.csv). Each day
+    # of the period carries an expected load of n_finals / period length.
+    finals = load_final_counts(cal)
     fin_mask = np.zeros(len(days), dtype=bool)
+    load = np.zeros(len(days))
     for _, r in finals.iterrows():
-        fin_mask |= (days >= r["start"]) & (days <= r["end"])
-    f["is_finals"] = fin_mask
+        in_p = (days >= r["finals_start"]) & (days <= r["finals_end"])
+        fin_mask |= in_p
+        load[in_p] += r["load_per_day"]
+    f["is_finals"] = fin_mask          # inside an official finals period (taken terms)
+    f["finals_load_today"] = np.round(load, 6)  # expected number of finals on this day
 
     f["semester"] = None
     for name, (a, b) in SEMESTERS.items():
         f.loc[(days >= a) & (days <= b), "semester"] = name
     f["in_semester"] = f["semester"].notna()
 
-    # exam load: midterms in the next 7 days (including today); finals days count as 1
-    exam_days = pd.Series(f["midterms_today"] + f["is_finals"].astype(int), index=days)
-    rev = exam_days[::-1].rolling(7, min_periods=1).sum()[::-1]
-    f["exams_next_7d"] = rev.astype(int).values
+    # exam load over the next 7 days (including today): midterms are counted
+    # exactly (integers); finals add their expected load, so the sum is a float.
+    def next_7d(x):
+        return pd.Series(x, index=days)[::-1].rolling(7, min_periods=1).sum()[::-1].values
+    f["finals_load_next_7d"] = np.round(next_7d(load), 4)
+    f["exams_next_7d"] = np.round(next_7d(f["midterms_today"].values.astype(float))
+                                  + next_7d(load), 4)
 
-    # days until the next exam (midterm or finals day), capped at 30
-    # use every known exam date, including ones after the statement ends
+    # days until the next exam (midterm or finals-period day), capped at 30;
+    # uses every known exam date, including ones after the statement ends.
+    # Inside a finals period the real next exam day is unknown, so every day of
+    # the period counts as an exam day (value 0) - control with is_finals.
     finals_days = [d for _, r in finals.iterrows()
-                   for d in pd.date_range(r["start"], r["end"])]
+                   for d in pd.date_range(r["finals_start"], r["finals_end"])]
     exam_dates = pd.DatetimeIndex(sorted(set(mid["date"]) | set(finals_days)))
     nxt = np.searchsorted(exam_dates.values, days.values)
     dist = np.full(len(days), np.nan)
@@ -259,9 +290,12 @@ def main():
     d = daily[~daily["abroad"]].copy()
     d["week"] = d["date"].dt.to_period("W-SUN").dt.start_time
     agg = {c: "sum" for c in d.columns if c.startswith(("n_", "spend_", "midterms_"))}
+    agg["finals_load_today"] = "sum"
     agg.update(is_finals="max", is_holiday="max", in_semester="max", date="count")
     weekly = d.groupby("week").agg(agg).rename(columns={"date": "n_days",
-                                                        "midterms_today": "midterms"})
+                                                        "midterms_today": "midterms",
+                                                        "finals_load_today": "finals_load"})
+    weekly["finals_load"] = weekly["finals_load"].round(4)
     weekly["exam_week"] = (weekly["midterms"] > 0) | weekly["is_finals"]
     weekly = weekly[weekly["n_days"] == 7].reset_index()  # drop partial first/last weeks
     real_cols = [c for c in weekly.columns if c.startswith("spend_real_")]

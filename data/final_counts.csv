@@ -1,0 +1,5 @@
+term,n_finals,finals_start,finals_end,source,note
+Fall 2024,5,2025-01-02,2025-01-12,number of courses taken that term (user-confirmed); personal final dates unknown,"DSA201, ENS208, HUM201, MATH201, MATH203; MATH204 withdrawn (W), not counted"
+Spring 2025,5,2025-05-24,2025-06-04,number of courses taken that term (user-confirmed); personal final dates unknown,"ENS205, IE303, IE311, MATH204, MATH306; IE311 Exam 3 (2025-05-29) is its final, not listed in midterms.csv"
+Fall 2025,6,2026-01-04,2026-01-14,number of courses taken that term (user-confirmed); personal final dates unknown,"ACC201, IE305, IE312, IE401, IE405, SPS303"
+Fall 2026,6,2027-01-04,2027-01-13,number of courses taken that term (user-confirmed); personal final dates unknown,"DSA210, FIN301, FIN405, IE304, IE313, PSY201; after bank data end, used for completeness"

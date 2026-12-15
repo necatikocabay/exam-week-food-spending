@@ -59,7 +59,8 @@ Defined before running any tests. α = 0.05 for each test.
 
 ### Methodological notes
 
-- **Exam intensity, not just a 0/1 flag.** Midterms are dense (in Fall 2025 almost every November week had one), so a binary "exam week" label is blurry. Main variables are `exams_next_7d` (exams in the coming 7 days) and `days_to_next_exam`.
+- **Exam intensity, not just a 0/1 flag.** Midterms are dense (in Fall 2025 almost every November week had one), so a binary "exam week" label is blurry. Main variables are `exams_next_7d` (exams in the coming 7 days, including today) and `days_to_next_exam`.
+- **Final exams have no personal dates.** Only the official finals period and the number of courses taken each term are known (`data/final_counts.csv`). Each finals-period day therefore carries an *expected* load of n_finals / period length (e.g. 6 finals over 11 days = 0.55 per day). `exams_next_7d` = midterms in the next 7 days + this expected finals load (a float; the finals part is also stored as `finals_load_next_7d`, the weekly table has `finals_load`). Inside a finals period the real next exam day is unknown, so `days_to_next_exam` is 0 there; models should control for `is_finals`.
 - **The right comparison group.** Exam weeks vs. holiday weeks would mostly measure "on campus vs. at home". The main comparison is **in-semester exam weeks vs. in-semester non-exam weeks**. Holidays enter as a separate group or control. With only 26 non-exam semester weeks, power is limited.
 - **Weeks are not independent** (lag-1 autocorrelation ≈ 0.34). Permutation tests shuffle labels **within semesters** (block permutation), and regressions use HAC (Newey-West) or semester-clustered standard errors.
 - **Multiple testing.** Holm correction across H1-H5. Anything outside these five is labelled exploratory.
@@ -76,6 +77,7 @@ src/build_cpi.py                       monthly CPI changes (TCMB page) → data/
 src/clean.py                           card purchases + exam dates + CPI → data/processed/*
 data/midterms.csv                      midterm dates with source notes
 data/calendar_events.csv               semesters, final weeks, holidays
+data/final_counts.csv                  number of finals per term (personal final dates unknown)
 data/cpi_tr.csv                        monthly CPI index (base 2026-11 = 100)
 data/cpi_tr_NOTE.md                    CPI source and method
 data/processed/food_transactions.csv   one row per food purchase (anonymised)
@@ -101,8 +103,8 @@ python src/clean.py            # needs the local-only card purchase and merchant
 - [x] Midterm dates and academic calendar compiled
 - [x] Cleaning pipeline and anonymised processed tables
 - [x] Inflation adjustment (TÜİK CPI)
-- [ ] Exploratory data analysis: weekly trend with exam periods, hour-of-day pattern, category shares, orders vs. days to next exam
-- [ ] Hypothesis tests H1-H5 with Holm correction
+- [x] Exploratory data analysis: weekly trend with exam periods, hour-of-day pattern, category shares, orders vs. days to next exam
+- [ ] Hypothesis tests H1-H5 with Holm correction (H1-H3 done)
 - [ ] Poisson / Negative Binomial regression with controls
 - [ ] Machine learning: weekly order forecasting
 - [ ] Time series and causal inference discussion
